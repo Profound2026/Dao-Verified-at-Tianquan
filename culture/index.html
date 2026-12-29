@@ -1,0 +1,2747 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>证道天泉 · 品牌文化志（珍藏版）</title>
+<meta name="description" content="证道天泉品牌文化手册·珍藏版：源头有活水，心中有良知。完整收录品牌典故、水源传奇、以水载道、十六字心法、品牌标识、品牌愿景与品牌定位。">
+<style>
+  :root{
+    /* —— 典藏画册色板（取自《品牌文化志》原册） —— */
+    --purple-deep:#231140;      /* 玄紫 · 封面/典藏全幅底 */
+    --purple:#2f1754;           /* 深葡紫 · 标题/重点块 */
+    --purple-mid:#4d2a80;       /* 葡紫 · 强调/边框 */
+    --purple-soft:#ece4f5;      /* 淡紫 · 伏笔/金字塔中层 */
+    --purple-tint:#f5f0fa;      /* 浅紫雾 · 呼应卡片 */
+    --paper:#f8f5ee;            /* 宣纸米白 · 正文主底 */
+    --paper-warm:#f0eadc;       /* 暖笺 · 批注/引用底 */
+    --paper-card:#fdfbf6;       /* 素白笺 · 卡片内底 */
+    --gold:#c8a860;             /* 鎏金 · 深底主金 */
+    --gold-bright:#dfc27d;      /* 亮金 · 深底标题/强调 */
+    --gold-deep:#9a7832;        /* 沉金 · 浅底标签/序号 */
+    --gold-line:rgba(184,147,63,.42);
+    --gold-line-soft:rgba(184,147,63,.22);
+    --purple-line:rgba(77,42,128,.22);
+    --seal:#9d2c27;             /* 朱砂印章红 */
+    --ink:#272130;              /* 正文墨色 */
+    --ink-sub:#595066;          /* 次要正文 */
+    --ink-dim:#877e94;          /* 注释/页眉 */
+    --cream:#f3e7ca;            /* 深底米金字 */
+    --serif:Georgia,"Times New Roman","Songti SC","STSong","Noto Serif CJK SC","Noto Serif SC","SimSun",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+    --topbar-h:58px;
+    --sidebar-w:248px;
+  }
+
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;background:var(--paper)}
+  body{
+    font-family:var(--serif);
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.95;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--purple);color:var(--cream)}
+  ::-webkit-scrollbar{width:9px}
+  ::-webkit-scrollbar-track{background:var(--paper-warm)}
+  ::-webkit-scrollbar-thumb{background:rgba(77,42,128,.28);border-radius:4px}
+  ::-webkit-scrollbar-thumb:hover{background:rgba(77,42,128,.45)}
+
+  img{max-width:100%;height:auto}
+  a{color:inherit}
+
+  /* ========== 顶部固定导航 ========== */
+  .topbar{
+    position:fixed;top:0;left:0;right:0;height:var(--topbar-h);z-index:200;
+    background:rgba(35,17,64,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(200,168,96,.24);
+    display:flex;align-items:center;justify-content:space-between;
+    padding:0 24px;color:var(--cream);
+  }
+  .topbar-left{display:flex;align-items:center;gap:14px;min-width:0}
+  .back-home{
+    display:inline-flex;align-items:center;gap:6px;
+    text-decoration:none;font-family:var(--sans);font-size:13px;
+    color:var(--gold-bright);padding:6px 12px;border-radius:3px;
+    border:1px solid rgba(200,168,96,.32);white-space:nowrap;
+    transition:background .2s,color .2s;
+  }
+  .back-home:hover{background:var(--gold);color:var(--purple-deep)}
+  .top-brand{
+    display:flex;align-items:center;gap:10px;text-decoration:none;
+    color:var(--cream);min-width:0;
+  }
+  .top-brand img{width:28px;height:auto;flex-shrink:0}
+  .top-brand-title{
+    font-size:15px;letter-spacing:.2em;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis;
+  }
+  .top-brand-title span{color:var(--gold);font-size:12px;letter-spacing:.15em;margin-left:6px}
+  .topbar-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+  .top-btn{
+    display:inline-flex;align-items:center;gap:6px;
+    font-family:var(--sans);font-size:13px;letter-spacing:.06em;
+    padding:6px 13px;border-radius:3px;text-decoration:none;cursor:pointer;
+    border:1px solid rgba(200,168,96,.32);background:transparent;color:var(--cream);
+    transition:background .2s,color .2s,border-color .2s;white-space:nowrap;
+  }
+  .top-btn:hover{background:rgba(200,168,96,.18);border-color:var(--gold)}
+  .top-btn-gold{
+    background:var(--gold);color:var(--purple-deep);border-color:var(--gold);font-weight:600;
+  }
+  .top-btn-gold:hover{background:var(--gold-bright);border-color:var(--gold-bright);color:var(--purple-deep)}
+  .toc-toggle{display:none}
+  .read-progress{
+    position:absolute;left:0;bottom:0;height:2px;width:0;
+    background:linear-gradient(90deg,var(--gold),var(--gold-bright));
+    transition:width .08s linear;
+  }
+
+  /* ========== 整体两栏阅读壳 ========== */
+  .shell{
+    display:flex;padding-top:var(--topbar-h);min-height:100vh;
+  }
+
+  /* 左侧固定目录（桌面端） */
+  .sidebar{
+    position:fixed;top:var(--topbar-h);left:0;bottom:0;width:var(--sidebar-w);
+    background:var(--paper-card);
+    border-right:1px solid var(--gold-line-soft);
+    overflow-y:auto;padding:24px 18px 36px;z-index:120;
+  }
+  .sidebar-head{
+    font-family:var(--sans);font-size:11.5px;letter-spacing:.16em;color:var(--gold-deep);
+    padding:0 10px 12px;margin-bottom:10px;white-space:nowrap;
+    border-bottom:1px solid var(--gold-line-soft);
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+  }
+  .toc-list{list-style:none}
+  .toc-list li{margin-bottom:3px}
+  .toc-link{
+    display:flex;align-items:baseline;justify-content:space-between;gap:8px;
+    padding:7px 10px;border-radius:3px;text-decoration:none;
+    font-size:14px;color:var(--ink-sub);letter-spacing:.06em;
+    border-left:2px solid transparent;transition:background .18s,color .18s,border-color .18s;
+  }
+  .toc-link:hover{background:var(--purple-tint);color:var(--purple)}
+  .toc-link.active{
+    background:var(--purple-tint);color:var(--purple);font-weight:700;
+    border-left-color:var(--purple);
+  }
+  .toc-num{color:var(--gold-deep);font-size:12px;margin-right:6px;font-weight:400}
+  .toc-pg{font-family:var(--sans);font-size:11px;color:var(--ink-dim);flex-shrink:0}
+  .toc-sub{
+    list-style:none;margin:2px 0 8px 18px;padding-left:10px;
+    border-left:1px solid var(--gold-line-soft);
+  }
+  .toc-sub a{
+    display:block;padding:3px 8px;font-size:12.5px;color:var(--ink-dim);
+    text-decoration:none;border-radius:2px;transition:color .18s,background .18s;
+  }
+  .toc-sub a:hover{color:var(--purple);background:var(--purple-tint)}
+  .toc-sub a.active{color:var(--purple);font-weight:600}
+  .sidebar-foot{
+    margin-top:20px;padding-top:16px;border-top:1px solid var(--gold-line-soft);
+    display:flex;flex-direction:column;gap:8px;
+  }
+  .sidebar-foot a{
+    display:block;text-align:center;padding:8px 10px;border-radius:3px;
+    font-family:var(--sans);font-size:12.5px;text-decoration:none;
+    border:1px solid var(--gold-line);color:var(--purple);background:var(--paper);
+    transition:background .2s,color .2s;
+  }
+  .sidebar-foot a:hover{background:var(--purple);color:var(--cream);border-color:var(--purple)}
+
+  .drawer-mask{
+    display:none;position:fixed;inset:var(--topbar-h) 0 0 0;
+    background:rgba(20,10,36,.48);z-index:110;
+  }
+  .drawer-mask.open{display:block}
+
+  /* 右侧主阅读区 */
+  .main{
+    margin-left:var(--sidebar-w);flex:1;min-width:0;
+  }
+
+  /* ========== 深紫典藏全幅版（封面 / 四句教 / 智慧之泉 / 藏珍页） ========== */
+  .plate-purple{
+    background:
+      radial-gradient(ellipse 68% 48% at 50% 30%,rgba(94,54,158,.32),transparent 72%),
+      var(--purple-deep);
+    color:var(--cream);
+    padding:56px 28px;
+    position:relative;
+  }
+  .plate-frame{
+    max-width:860px;margin:0 auto;
+    border:1px solid rgba(200,168,96,.42);
+    padding:10px;position:relative;
+  }
+  .plate-frame-inner{
+    border:1px solid rgba(200,168,96,.24);
+    padding:clamp(44px,7vw,78px) clamp(24px,6vw,64px);
+    text-align:center;
+    position:relative;
+  }
+
+  /* 封面 */
+  .cover-eyebrow{
+    font-family:var(--sans);font-size:13px;letter-spacing:.5em;
+    color:var(--gold);opacity:.9;margin-bottom:28px;
+  }
+  .cover-seal-logo{
+    width:72px;height:auto;display:block;margin:0 auto 28px;
+  }
+  .cover-title-row{
+    display:inline-flex;align-items:center;justify-content:center;gap:16px;
+    margin:0 auto 28px;max-width:100%;
+  }
+  .cover-calligraphy{
+    width:min(68vw,500px);height:auto;display:block;
+    filter:drop-shadow(0 4px 18px rgba(200,168,96,.22));
+  }
+  .seal-stamp{
+    display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+    background:var(--seal);color:#f7eee0;
+    padding:6px 5px;border-radius:2px;line-height:1.18;
+    font-size:14px;font-weight:600;letter-spacing:.08em;
+    box-shadow:0 2px 8px rgba(0,0,0,.22);flex-shrink:0;
+    writing-mode:vertical-rl;text-orientation:upright;
+  }
+  .seal-stamp-lg{padding:8px 6px;font-size:16px;letter-spacing:.12em}
+  .cover-verse{
+    font-size:clamp(15px,2.2vw,19px);letter-spacing:.2em;color:var(--cream);opacity:.92;
+    line-height:1.9;
+  }
+  .cover-verse .v-part{display:inline-block;white-space:nowrap}
+  .cover-verse .v-dot{margin:0 .2em}
+  .cover-motto .m-part{display:inline-block;white-space:nowrap}
+  .gold-rule{
+    width:110px;height:1px;background:var(--gold);margin:28px auto;opacity:.75;
+  }
+  .cover-book-title{
+    font-size:clamp(30px,4.8vw,44px);letter-spacing:.42em;color:#fff;
+    font-weight:700;padding-left:.42em;margin-bottom:12px;
+  }
+  .cover-book-sub{
+    font-family:var(--sans);font-size:13px;letter-spacing:.45em;
+    color:var(--gold);opacity:.88;padding-left:.45em;
+  }
+  .cover-motto{
+    margin-top:46px;font-size:15px;letter-spacing:.35em;color:var(--cream);opacity:.85;
+  }
+  .cover-meta{
+    margin-top:36px;padding-top:24px;border-top:1px solid rgba(200,168,96,.2);
+    font-family:var(--sans);font-size:13px;letter-spacing:.18em;color:var(--gold);
+    display:flex;flex-direction:column;gap:8px;opacity:.88;
+  }
+  .cover-actions{
+    margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;
+  }
+  .cover-btn{
+    display:inline-block;padding:11px 28px;border-radius:3px;
+    font-family:var(--sans);font-size:14px;letter-spacing:.15em;text-decoration:none;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .cover-btn-primary{background:var(--gold);color:var(--purple-deep);font-weight:600}
+  .cover-btn-primary:hover{background:var(--gold-bright)}
+  .cover-btn-ghost{border:1px solid rgba(200,168,96,.48);color:var(--cream)}
+  .cover-btn-ghost:hover{background:rgba(200,168,96,.16);border-color:var(--gold-bright)}
+
+  /* ========== 宣纸书页通用容器 ========== */
+  .book-sheet{
+    max-width:920px;margin:0 auto;
+    padding:clamp(48px,6.5vw,76px) clamp(20px,5vw,56px);
+    border-bottom:1px solid var(--gold-line-soft);
+    scroll-margin-top:calc(var(--topbar-h) + 8px);
+  }
+  .plate-purple{scroll-margin-top:var(--topbar-h)}
+
+  .running-head{
+    display:flex;justify-content:space-between;align-items:center;
+    padding-bottom:10px;margin-bottom:32px;
+    border-bottom:1px solid var(--gold-line);
+    font-family:var(--sans);font-size:12px;letter-spacing:.14em;color:var(--ink-dim);
+  }
+  .running-head .rh-right{color:var(--seal);font-weight:500}
+
+  .kicker{
+    font-family:var(--sans);font-size:12px;letter-spacing:.32em;
+    color:var(--gold-deep);text-transform:uppercase;margin-bottom:10px;
+  }
+  .ch-head{
+    display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:10px;
+  }
+  .ch-title{
+    font-size:clamp(30px,4.8vw,42px);color:var(--purple);
+    letter-spacing:.14em;line-height:1.25;font-weight:700;
+  }
+  .ch-sub{
+    font-size:clamp(16px,2.2vw,19px);color:var(--purple-mid);
+    letter-spacing:.08em;margin-bottom:24px;
+  }
+  .ch-divider{
+    height:1px;background:var(--purple-line);margin:20px 0 28px;
+  }
+
+  .sub-section{
+    margin-top:46px;padding-top:34px;
+    border-top:1px dashed var(--gold-line);
+    scroll-margin-top:calc(var(--topbar-h) + 18px);
+  }
+  .sub-kicker{
+    font-family:var(--sans);font-size:12px;letter-spacing:.22em;
+    color:var(--gold-deep);margin-bottom:8px;
+  }
+  .sub-title{
+    font-size:clamp(22px,3.2vw,29px);color:var(--purple);
+    letter-spacing:.08em;line-height:1.35;margin-bottom:16px;font-weight:700;
+  }
+  .sub-rule{
+    height:1px;background:var(--purple-line);margin-bottom:22px;
+  }
+
+  h4.minor-h{
+    font-size:18px;color:var(--purple);letter-spacing:.08em;
+    margin:26px 0 12px;font-weight:700;
+    display:flex;align-items:center;gap:10px;
+  }
+  h4.minor-h::before{
+    content:"";width:22px;height:1.5px;background:var(--gold-deep);flex-shrink:0;
+  }
+
+  p{margin-bottom:16px;font-size:16px;color:var(--ink);text-align:justify}
+  p:last-child{margin-bottom:0}
+  strong,b{color:var(--purple-deep);font-weight:700}
+
+  .note-small{
+    font-size:13.5px;color:var(--ink-sub);line-height:1.85;margin-top:18px;
+  }
+
+  /* 居中金句 */
+  .center-quote{
+    text-align:center;margin:30px auto;padding:22px 16px;
+    border-top:1px solid var(--gold-line);
+    border-bottom:1px solid var(--gold-line);
+    max-width:740px;
+    font-size:clamp(17px,2.4vw,21px);color:var(--purple);
+    letter-spacing:.1em;line-height:1.85;font-weight:600;
+  }
+  .center-quote small{
+    display:block;margin-top:8px;font-size:13px;font-weight:400;
+    color:var(--ink-dim);letter-spacing:.14em;
+  }
+
+  /* 左侧竖线引文 */
+  .quote-block{
+    margin:24px 0;padding:18px 24px;
+    border-left:3px solid var(--purple);
+    background:rgba(47,23,84,.035);
+    font-size:16.5px;color:var(--purple-deep);line-height:1.95;
+  }
+  .quote-block cite{
+    display:block;margin-top:8px;font-style:normal;
+    font-size:13px;color:var(--ink-dim);letter-spacing:.1em;
+  }
+
+  /* 暖笺批注框 */
+  .callout-warm{
+    margin:24px 0;padding:20px 24px;
+    background:var(--paper-warm);
+    border-left:3px solid var(--gold-deep);
+    border-radius:0 3px 3px 0;
+  }
+  .callout-warm .cw-title{
+    font-family:var(--sans);font-size:13px;letter-spacing:.16em;
+    color:var(--gold-deep);font-weight:700;margin-bottom:8px;
+  }
+  .callout-warm p{font-size:15px;color:var(--ink);margin-bottom:10px}
+  .callout-warm p:last-child{margin-bottom:0}
+
+  /* 淡紫呼应卡片 */
+  .callout-purple{
+    margin:22px 0;padding:20px 24px;
+    background:var(--purple-tint);
+    border:1px solid var(--purple-line);
+    border-radius:3px;
+  }
+
+  /* 深紫横幅 */
+  .banner-purple{
+    margin:28px 0;padding:28px 28px;
+    background:var(--purple-deep);color:var(--cream);
+    border-radius:3px;text-align:center;
+    border:1px solid rgba(200,168,96,.3);
+  }
+  .banner-purple .bp-tag{
+    font-family:var(--sans);font-size:12px;letter-spacing:.35em;
+    color:var(--gold);margin-bottom:10px;
+  }
+  .banner-purple p{
+    text-align:center;color:var(--cream);font-size:15.5px;margin-bottom:8px;
+  }
+  .banner-purple .bp-em{
+    font-size:clamp(18px,2.8vw,23px);color:var(--gold-bright);
+    letter-spacing:.12em;font-weight:700;margin-top:6px;
+  }
+
+  /* 扉页（第 2 页） */
+  .frontispiece-grid{
+    display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;
+    padding:16px 0;
+  }
+  .photo-frame-gold{
+    padding:10px;background:var(--paper-card);
+    border:1px solid var(--gold-line);
+    box-shadow:0 12px 32px rgba(35,17,64,.08);
+  }
+  .photo-frame-gold img{width:100%;display:block;cursor:zoom-in}
+  .photo-cap{
+    font-family:var(--sans);font-size:12.5px;color:var(--ink-dim);
+    margin-top:10px;letter-spacing:.08em;
+  }
+  .front-right{
+    display:flex;flex-direction:column;align-items:center;text-align:center;
+  }
+  .vert-couplet{
+    display:flex;flex-direction:row-reverse;gap:34px;align-items:flex-start;
+    margin-bottom:26px;
+  }
+  .vert-col{
+    writing-mode:vertical-rl;text-orientation:upright;
+    font-size:clamp(24px,3.2vw,30px);letter-spacing:.35em;
+    color:var(--purple);line-height:1.5;font-weight:600;
+  }
+  .front-seal-wrap{
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .front-dedication{
+    font-size:15.5px;color:var(--ink-sub);line-height:2;letter-spacing:.1em;
+    margin-top:8px;
+  }
+
+  /* 卷首三栏指引 */
+  .tri-guide{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px;
+  }
+  .tri-item{
+    border-top:1.5px solid var(--gold);padding-top:14px;
+  }
+  .tri-item h4{font-size:16px;color:var(--purple);letter-spacing:.12em;margin-bottom:8px}
+  .tri-item p{font-size:14px;color:var(--ink-sub);text-align:left;line-height:1.8}
+
+  /* 书内目录页（第 4 页） */
+  .book-toc{margin-top:20px;border-top:1.5px solid var(--purple-line)}
+  .book-toc-row{
+    display:grid;grid-template-columns:52px 1fr 48px;align-items:center;gap:12px;
+    padding:18px 8px;border-bottom:1px solid var(--gold-line-soft);
+    text-decoration:none;transition:background .18s;
+  }
+  .book-toc-row:hover{background:var(--purple-tint)}
+  .bt-num{font-size:24px;color:var(--gold-deep);font-weight:600;text-align:center}
+  .bt-main{min-width:0}
+  .bt-title{font-size:19px;color:var(--purple);font-weight:700;letter-spacing:.1em}
+  .bt-title span{font-size:14.5px;font-weight:400;color:var(--purple-mid);margin-left:10px;letter-spacing:.06em}
+  .bt-desc{font-family:var(--sans);font-size:12.5px;color:var(--ink-dim);margin-top:4px;letter-spacing:.04em}
+  .bt-pg{font-family:var(--serif);font-size:16px;color:var(--purple);text-align:right;font-weight:600}
+
+  /* 双栏对照卡片 */
+  .two-col{
+    display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:24px 0;
+  }
+  .col-box{
+    padding:18px 22px;background:var(--paper-card);
+    border-top:2px solid var(--gold-line);
+    border-bottom:1px solid var(--gold-line-soft);
+  }
+  .col-box h4{
+    font-size:17px;color:var(--purple);margin-bottom:10px;letter-spacing:.06em;
+  }
+  .col-box p{font-size:14.8px;color:var(--ink-sub);line-height:1.85}
+
+  /* 四句教深紫竖排（第 6 页） */
+  .siju-plate-title{
+    font-size:24px;letter-spacing:.5em;color:var(--gold-bright);padding-left:.5em;margin-bottom:8px;
+  }
+  .siju-plate-en{
+    font-family:var(--sans);font-size:11px;letter-spacing:.35em;
+    color:var(--gold);opacity:.78;margin-bottom:44px;
+  }
+  .siju-vert-grid{
+    display:flex;flex-direction:row-reverse;justify-content:center;
+    gap:clamp(22px,5vw,56px);margin:0 auto 40px;
+  }
+  .siju-vert-col{
+    writing-mode:vertical-rl;text-orientation:upright;
+    font-size:clamp(22px,3.2vw,31px);letter-spacing:.38em;line-height:1.5;
+    color:var(--cream);
+  }
+  .siju-vert-col:nth-child(odd){color:var(--gold-bright)}
+  .siju-src{
+    font-family:var(--sans);font-size:13px;letter-spacing:.26em;color:var(--gold);opacity:.85;
+  }
+  .siju-comment{
+    max-width:560px;margin:0 auto;font-size:15px;color:var(--cream);
+    opacity:.88;line-height:2.1;text-align:center;
+  }
+  .siju-foot{
+    margin-top:34px;font-family:var(--sans);font-size:12px;
+    letter-spacing:.4em;color:var(--gold);opacity:.72;
+  }
+
+  /* 诗句展示 */
+  .poem-box{
+    text-align:center;margin:24px 0 28px;padding:18px 16px;
+  }
+  .poem-lines{
+    font-size:clamp(18px,2.6vw,22px);color:var(--purple);
+    letter-spacing:.14em;line-height:2.1;font-weight:600;
+  }
+  .poem-author{
+    margin-top:8px;font-family:var(--sans);font-size:12.5px;
+    color:var(--ink-dim);letter-spacing:.18em;
+  }
+
+  /* 四字倒装与四字拆解（第 8 页） */
+  .flip-compare{
+    display:grid;grid-template-columns:1fr 44px 1fr;gap:14px;align-items:center;
+    margin:26px 0;
+  }
+  .flip-card{
+    padding:22px 22px;background:var(--paper-card);border-top:2px solid var(--purple-line);
+  }
+  .flip-card.after{border-top:2px solid var(--purple)}
+  .flip-card h4{font-size:26px;color:var(--purple);letter-spacing:.16em;margin-bottom:6px}
+  .flip-card .fc-tag{
+    font-family:var(--sans);font-size:12.5px;color:var(--gold-deep);
+    letter-spacing:.1em;margin-bottom:12px;font-weight:600;
+  }
+  .flip-card p{font-size:14.5px;color:var(--ink-sub);line-height:1.85}
+  .flip-arrow{text-align:center;font-size:24px;color:var(--gold-deep)}
+
+  .char-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0;
+  }
+  .char-card{
+    border:1px solid var(--purple-line);background:var(--paper-card);
+    padding:22px 14px;text-align:center;
+  }
+  .char-card .big-char{
+    font-size:36px;color:var(--purple);font-weight:700;margin-bottom:8px;
+  }
+  .char-card .char-sub{
+    font-family:var(--sans);font-size:12px;letter-spacing:.18em;
+    color:var(--gold-deep);margin-bottom:10px;
+  }
+  .char-card p{
+    font-size:13.5px;color:var(--ink-sub);text-align:center;line-height:1.75;
+  }
+
+  /* 一副联句（第 9 页） */
+  .couplet-split{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center;
+    margin:24px 0;
+  }
+  .couplet-plaque{
+    border:1px solid var(--gold-line);padding:8px;background:var(--paper-card);
+  }
+  .couplet-plaque-in{
+    border:1px solid var(--gold-line-soft);padding:28px 20px;
+    display:flex;flex-direction:column;align-items:center;
+  }
+  .couplet-cols{
+    display:flex;flex-direction:row-reverse;gap:40px;justify-content:center;
+  }
+  .couplet-col{
+    display:flex;flex-direction:column;align-items:center;gap:14px;
+  }
+  .couplet-col .c-text{
+    writing-mode:vertical-rl;text-orientation:upright;
+    font-size:24px;letter-spacing:.3em;color:var(--purple);font-weight:600;
+  }
+  .couplet-col .c-who{
+    font-family:var(--sans);font-size:12px;color:var(--gold-deep);letter-spacing:.15em;
+  }
+
+  /* 图像横幅（水源地等，复刻 PDF 裁剪构图） */
+  .figure-wide{margin:0 0 28px}
+  .figure-wide .img-crop{
+    width:100%;overflow:hidden;border:1px solid var(--gold-line-soft);
+    background:#1a1e20;
+  }
+  .figure-wide .img-crop img{
+    width:100%;display:block;object-fit:cover;cursor:zoom-in;
+  }
+  .crop-waterfall{aspect-ratio:16/6.8}
+  .crop-waterfall img{height:100%;object-position:center top}
+  .crop-mountain{aspect-ratio:16/9}
+  .crop-mountain img{height:100%;object-position:center center}
+  .crop-stream{aspect-ratio:16/5.5}
+  .crop-stream img{height:100%;object-position:center top}
+  .crop-stream-tall{aspect-ratio:16/6.8}
+  .crop-stream-tall img{height:100%;object-position:center top}
+
+  .figure-art{
+    margin:20px 0 26px;padding:10px;background:var(--paper-card);
+    border:1px solid var(--gold-line);
+  }
+  .figure-art img{width:100%;display:block;cursor:zoom-in}
+
+  /* 四项核心数据条（第 10 页） */
+  .stats-bar{
+    display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1.5px solid var(--purple);border-bottom:1.5px solid var(--purple);
+    padding:20px 0;margin:28px 0;text-align:center;
+  }
+  .stats-item{padding:4px 10px;border-right:1px solid var(--gold-line-soft)}
+  .stats-item:last-child{border-right:none}
+  .stats-item b{
+    display:block;font-size:clamp(22px,3vw,28px);color:var(--purple);
+    letter-spacing:.06em;margin-bottom:4px;
+  }
+  .stats-item span{font-family:var(--sans);font-size:12.5px;color:var(--ink-dim)}
+
+  /* 1517-1527 时间轴（第 13 页） */
+  .timeline-3{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:24px;
+    margin:24px 0 28px;padding:22px 0;
+    border-top:1px solid var(--gold-line);border-bottom:1px solid var(--gold-line-soft);
+  }
+  .tl-item .tl-year{
+    font-size:28px;color:var(--gold-deep);font-weight:700;line-height:1.2;margin-bottom:8px;
+  }
+  .tl-item h4{font-size:16.5px;color:var(--purple);margin-bottom:8px}
+  .tl-item p{font-size:14px;color:var(--ink-sub);text-align:left;line-height:1.8}
+
+  /* 表格通用 */
+  .table-wrap{overflow-x:auto;margin:22px 0}
+  table.book-table{
+    width:100%;border-collapse:collapse;font-size:14.8px;
+    border-top:2px solid var(--purple);border-bottom:2px solid var(--purple);
+    background:var(--paper-card);
+  }
+  table.book-table th{
+    text-align:left;padding:12px 14px;color:var(--purple);font-weight:700;
+    border-bottom:1px solid var(--gold-line);background:var(--paper-warm);
+    white-space:nowrap;
+  }
+  table.book-table td{
+    padding:12px 14px;border-bottom:1px solid var(--gold-line-soft);
+    color:var(--ink);vertical-align:top;line-height:1.8;
+  }
+  table.book-table tr:last-child td{border-bottom:none}
+  table.book-table td.td-key{color:var(--purple);font-weight:700;white-space:nowrap}
+
+  /* 三教总结深紫条（第 19 页） */
+  .sanjiao-bar{
+    display:grid;grid-template-columns:repeat(3,1fr);
+    background:var(--purple-deep);color:var(--cream);
+    border-top:2px solid var(--gold);border-bottom:2px solid var(--gold);
+    margin:28px 0;text-align:center;
+  }
+  .sj-cell{padding:22px 16px;border-right:1px solid rgba(200,168,96,.2)}
+  .sj-cell:last-child{border-right:none}
+  .sj-cell b{display:block;font-size:18px;color:var(--gold-bright);margin-bottom:6px;letter-spacing:.08em}
+  .sj-cell span{font-family:var(--sans);font-size:13.5px;color:var(--cream);opacity:.88}
+
+  /* 十六字心法匾 & 大学八条目（第 20 页） */
+  .xinfa-plaque{
+    border:1px solid var(--gold-line);padding:8px;background:var(--paper-card);margin:26px 0;
+  }
+  .xinfa-plaque-in{
+    border:1px solid var(--gold-line-soft);padding:34px 24px;text-align:center;
+  }
+  .xinfa-label{
+    font-family:var(--sans);font-size:12px;letter-spacing:.4em;
+    color:var(--gold-deep);margin-bottom:18px;
+  }
+  .xinfa-lines{
+    font-size:clamp(22px,3.6vw,30px);color:var(--purple);
+    letter-spacing:.2em;line-height:2;font-weight:700;
+  }
+
+  .batiaomu-wrap{margin:26px 0}
+  .batiaomu-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:14px;
+  }
+  .btm-group-row{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:8px;
+  }
+  .btm-box{
+    padding:14px 6px;text-align:center;font-size:16px;letter-spacing:.12em;
+    font-weight:700;border-radius:2px;
+  }
+  .btm-inner{background:var(--purple);color:var(--cream)}
+  .btm-outer{background:var(--paper-card);color:var(--ink-dim);border:1px solid var(--purple-line)}
+  .btm-caption{
+    margin-top:8px;padding-top:6px;text-align:center;
+    font-family:var(--sans);font-size:12px;letter-spacing:.12em;
+  }
+  .btm-caption.c-in{border-top:2px solid var(--purple);color:var(--purple);font-weight:600}
+  .btm-caption.c-out{border-top:2px solid var(--gold-line);color:var(--gold-deep)}
+
+  /* 拆解「证」字（第 21 页） */
+  .zheng-split{
+    display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:start;margin:20px 0;
+  }
+  .zheng-eq{
+    display:flex;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;
+  }
+  .z-tile{
+    width:72px;height:72px;display:flex;align-items:center;justify-content:center;
+    font-size:36px;font-weight:700;
+  }
+  .z-tile-dark{background:var(--purple);color:var(--cream)}
+  .z-tile-light{background:var(--paper-card);color:var(--purple);border:1.5px solid var(--gold-line)}
+  .z-op{font-size:22px;color:var(--gold-deep);font-weight:600}
+  .poster-box{
+    background:var(--paper-card);padding:8px;border:1px solid var(--gold-line);
+  }
+  .poster-box img{width:100%;display:block;cursor:zoom-in}
+
+  /* 十六字条目卡（第 22-23 页） */
+  .xinfa-item{margin:24px 0;padding-bottom:24px;border-bottom:1px solid var(--gold-line-soft)}
+  .xinfa-item:last-of-type{border-bottom:none}
+  .xi-num{font-family:var(--sans);font-size:12px;letter-spacing:.25em;color:var(--gold-deep);margin-bottom:4px}
+  .xi-title{font-size:24px;color:var(--purple);letter-spacing:.12em;margin-bottom:10px;font-weight:700}
+  .xi-quote{font-size:15px;color:var(--purple-mid);margin-bottom:12px;font-weight:600}
+  .xi-daily{
+    margin-top:12px;padding:10px 14px;background:var(--paper-warm);
+    font-family:var(--sans);font-size:13.5px;color:var(--ink-sub);border-radius:2px;
+  }
+  .xi-daily span{color:var(--gold-deep);font-weight:700;letter-spacing:.14em;margin-right:10px}
+
+  /* 品牌底色三栏 */
+  .base-3{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:18px;
+    margin:22px 0;text-align:center;
+  }
+  .base-cell{
+    padding:18px 14px;border-right:1px solid var(--gold-line-soft);
+  }
+  .base-cell:last-child{border-right:none}
+  .base-cell h5{font-size:20px;color:var(--purple);letter-spacing:.2em;margin-bottom:8px}
+  .base-cell p{font-size:14px;color:var(--ink-sub);text-align:center;line-height:1.8}
+
+  /* 书法展示框（第 24 页） */
+  .calligraphy-frame{
+    background:var(--purple-deep);padding:10px;margin:22px 0 28px;
+  }
+  .calligraphy-frame-in{
+    border:1px solid rgba(200,168,96,.36);padding:34px 24px 24px;text-align:center;
+  }
+  .calligraphy-frame-in img{width:min(80%,460px);margin:0 auto 16px;display:block}
+  .calligraphy-frame-in .cf-cap{
+    font-family:var(--sans);font-size:12.5px;letter-spacing:.22em;color:var(--gold);opacity:.9;
+  }
+
+  /* 徽标与星图（第 26 页） */
+  .id-visual-pair{
+    display:grid;grid-template-columns:.38fr .62fr;gap:22px;align-items:stretch;margin:22px 0 28px;
+  }
+  .id-card{
+    background:var(--paper-card);border:1px solid var(--gold-line);
+    padding:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;
+  }
+  .id-card img{max-height:210px;width:auto;object-fit:contain;cursor:zoom-in}
+  .id-card.star-card{padding:8px;background:var(--purple-deep)}
+  .id-card.star-card img{max-height:none;width:100%;height:100%;object-fit:cover}
+
+  /* 紫色色板条（第 27 页） */
+  .swatch-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 28px;
+    border:1px solid var(--gold-line-soft);background:var(--paper-card);
+  }
+  .swatch-box .sw-color{height:56px}
+  .swatch-box .sw-info{
+    padding:10px 8px;text-align:center;font-family:var(--sans);font-size:13px;color:var(--ink);
+  }
+  .swatch-box .sw-info span{color:var(--ink-dim);font-size:12px;margin-left:4px}
+
+  .purple-layers{list-style:none;margin:20px 0}
+  .purple-layers li{
+    display:grid;grid-template-columns:44px 1fr;gap:14px;
+    padding:18px 16px;border-bottom:1px solid var(--gold-line-soft);
+  }
+  .purple-layers li.highlight{
+    background:var(--purple-tint);border:1px solid var(--purple-line);
+    border-radius:3px;margin:8px 0;
+  }
+  .pl-num{font-size:20px;color:var(--purple);font-weight:700;text-align:center}
+  .pl-body h4{font-size:17px;color:var(--purple);margin-bottom:6px;letter-spacing:.06em}
+  .pl-body p{font-size:14.8px;color:var(--ink-sub);line-height:1.85}
+
+  /* 般若波罗蜜多公式盒（第 29 页） */
+  .prajna-eq{
+    display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;
+    margin:22px 0;padding:24px 20px;background:var(--paper-warm);
+    border-top:1px solid var(--gold-line);border-bottom:1px solid var(--gold-line);
+    text-align:center;
+  }
+  .pq-part b{display:block;font-size:20px;color:var(--purple);letter-spacing:.1em}
+  .pq-part span{font-family:var(--sans);font-size:12.5px;color:var(--ink-dim)}
+  .pq-op{font-size:20px;color:var(--gold-deep)}
+
+  /* 品牌定位金字塔（第 31 页） */
+  .pyramid-grid{
+    display:grid;grid-template-columns:.88fr 1.12fr;gap:36px;align-items:center;margin:26px 0;
+  }
+  .pyramid-svg-wrap{text-align:center}
+  .pyramid-svg-wrap svg{width:100%;max-width:320px;height:auto}
+  .pyramid-tiers{display:flex;flex-direction:column;gap:18px}
+  .pt-item{padding-bottom:16px;border-bottom:1px solid var(--gold-line-soft)}
+  .pt-item:last-child{border-bottom:none;padding-bottom:0}
+  .pt-item h4{font-size:16.5px;color:var(--purple);letter-spacing:.08em;margin-bottom:6px}
+  .pt-item h4 span{color:var(--gold-deep);font-weight:400;margin-left:6px;font-size:14px}
+  .pt-item p{font-size:14.5px;color:var(--ink-sub);line-height:1.85}
+
+  /* 三种场景（第 32 页） */
+  .scene-list{display:flex;flex-direction:column;gap:18px;margin:20px 0}
+  .scene-item{
+    padding:16px 20px;background:var(--paper-card);
+    border-left:3px solid var(--gold);border-radius:0 3px 3px 0;
+  }
+  .scene-item h4{font-size:16.5px;color:var(--purple);margin-bottom:6px;letter-spacing:.06em}
+  .scene-item p{font-size:14.8px;color:var(--ink-sub);line-height:1.85}
+
+  /* 章节导读尾条 */
+  .next-ch-bar{
+    margin-top:28px;padding-top:16px;border-top:1px solid var(--gold-line-soft);
+    display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;
+    font-size:14px;color:var(--ink-sub);
+  }
+  .next-ch-bar .nc-tag{
+    font-family:var(--sans);font-size:12px;letter-spacing:.18em;
+    color:var(--gold-deep);font-weight:700;flex-shrink:0;
+  }
+  .next-ch-bar a{
+    color:var(--purple);font-weight:700;text-decoration:none;
+    border-bottom:1px solid var(--purple-line);
+  }
+  .next-ch-bar a:hover{border-bottom-color:var(--purple)}
+
+  /* 藏珍页（第 33 页） */
+  .treasure-sec{
+    background:var(--purple-deep);color:var(--cream);
+    padding:60px 24px 72px;text-align:center;
+    scroll-margin-top:var(--topbar-h);
+  }
+  .treasure-head{max-width:740px;margin:0 auto 28px}
+  .treasure-head .kicker{color:var(--gold)}
+  .treasure-head h2{
+    font-size:clamp(26px,4vw,34px);color:var(--cream);
+    letter-spacing:.2em;margin-bottom:10px;
+  }
+  .treasure-head p{
+    text-align:center;color:var(--gold);font-size:14.5px;opacity:.9;
+  }
+  .treasure-actions{
+    display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:22px 0 32px;
+  }
+  .treasure-poster-wrap{
+    max-width:660px;margin:0 auto;
+    box-shadow:0 24px 64px rgba(0,0,0,.55);
+    border:1px solid rgba(200,168,96,.35);
+    background:#1c0c35;
+  }
+  .treasure-poster-wrap img{width:100%;display:block;cursor:zoom-in}
+  .treasure-tip{
+    margin-top:16px;font-family:var(--sans);font-size:12.5px;
+    color:var(--gold);opacity:.78;letter-spacing:.08em;
+  }
+
+  /* 页脚 */
+  .book-footer{
+    background:#170a2b;color:rgba(243,231,202,.76);
+    padding:42px 24px;text-align:center;
+    border-top:1px solid rgba(200,168,96,.22);
+    font-family:var(--sans);font-size:13px;letter-spacing:.1em;
+  }
+  .book-footer-links{
+    display:flex;gap:22px;justify-content:center;flex-wrap:wrap;margin-bottom:16px;
+  }
+  .book-footer-links a{
+    color:var(--gold-bright);text-decoration:none;padding-bottom:2px;
+    border-bottom:1px solid transparent;transition:border-color .2s;
+  }
+  .book-footer-links a:hover{border-bottom-color:var(--gold-bright)}
+  .book-footer p{
+    text-align:center;font-size:12.5px;color:rgba(243,231,202,.56);margin-bottom:4px;
+  }
+
+  /* 回到顶部按钮 */
+  #toTop{
+    position:fixed;right:22px;bottom:24px;width:44px;height:44px;border-radius:50%;
+    background:var(--purple-deep);color:var(--gold-bright);
+    border:1px solid rgba(200,168,96,.42);font-size:18px;cursor:pointer;
+    opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:150;
+    box-shadow:0 6px 18px rgba(0,0,0,.28);
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--gold);color:var(--purple-deep)}
+
+  /* 看图灯箱（克制无多余动效） */
+  .lightbox{
+    display:none;position:fixed;inset:0;z-index:500;
+    background:rgba(16,8,28,.92);padding:28px;
+    align-items:center;justify-content:center;flex-direction:column;gap:12px;
+  }
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:94vw;max-height:84vh;object-fit:contain;box-shadow:0 16px 48px rgba(0,0,0,.6)}
+  .lightbox-cap{font-family:var(--sans);font-size:13px;color:var(--cream);opacity:.85;text-align:center}
+  .lightbox-close{
+    position:absolute;top:16px;right:20px;background:rgba(200,168,96,.18);
+    color:var(--cream);border:1px solid rgba(200,168,96,.4);
+    width:38px;height:38px;border-radius:50%;font-size:20px;cursor:pointer;
+  }
+
+  /* ========== 响应式适配 ========== */
+  @media(max-width:1120px){
+    .sidebar{
+      transform:translateX(-100%);transition:transform .24s ease;
+      box-shadow:8px 0 32px rgba(0,0,0,.22);
+    }
+    .sidebar.open{transform:translateX(0)}
+    .main{margin-left:0}
+    .toc-toggle{display:inline-flex}
+  }
+  @media(max-width:780px){
+    .topbar{padding:0 10px}
+    .topbar-left{gap:8px}
+    .topbar-right{gap:6px}
+    .back-home{padding:5px 8px;font-size:12px}
+    .top-brand img{display:none}
+    .top-brand-title{font-size:14px;letter-spacing:.1em}
+    .top-brand-title span{display:none}
+    .top-btn{padding:5px 9px;font-size:12px;letter-spacing:.03em}
+    .top-btn-hide-sm{display:none}
+    .plate-purple{padding:28px 14px}
+    .plate-frame-inner{padding:36px 18px}
+    .cover-eyebrow{font-size:11.5px;letter-spacing:.32em;margin-bottom:20px}
+    .cover-verse{font-size:15px;letter-spacing:.14em}
+    .cover-motto{margin-top:32px;font-size:13.5px;letter-spacing:.18em}
+    .cover-meta{font-size:12px;letter-spacing:.1em}
+    .frontispiece-grid,.two-col,.couplet-split,.zheng-split,.id-visual-pair,.pyramid-grid{
+      grid-template-columns:1fr;gap:24px;
+    }
+    .tri-guide,.timeline-3,.sanjiao-bar,.base-3{grid-template-columns:1fr}
+    .stats-bar{grid-template-columns:repeat(2,1fr);gap:16px 0}
+    .stats-item:nth-child(2){border-right:none}
+    .flip-compare{grid-template-columns:1fr;gap:10px}
+    .flip-arrow{transform:rotate(90deg)}
+    .char-grid{grid-template-columns:repeat(2,1fr)}
+    .batiaomu-grid{grid-template-columns:1fr}
+    .swatch-strip{grid-template-columns:repeat(2,1fr)}
+    .base-cell{border-right:none;border-bottom:1px solid var(--gold-line-soft)}
+    .base-cell:last-child{border-bottom:none}
+    .sj-cell{border-right:none;border-bottom:1px solid rgba(200,168,96,.2)}
+    .sj-cell:last-child{border-bottom:none}
+    .cover-title-row{gap:10px}
+    .book-toc-row{grid-template-columns:38px 1fr 34px}
+    .bt-title span{display:block;margin-left:0;margin-top:2px;font-size:13.5px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== 顶部固定导航 ========== -->
+<header class="topbar">
+  <div class="topbar-left">
+    <a class="back-home" href="../index.html">← 返回官网</a>
+    <a class="top-brand" href="#cover">
+      <img src="../logo_gold.png" alt="证道天泉">
+      <div class="top-brand-title">品牌文化志<span>珍藏版</span></div>
+    </a>
+  </div>
+  <div class="topbar-right">
+    <button class="top-btn toc-toggle" id="tocToggle" type="button" aria-expanded="false">目录</button>
+    <a class="top-btn top-btn-hide-sm" href="#treasure">藏珍页</a>
+    <a class="top-btn top-btn-gold" href="tianquan-brand-culture.pdf" download="证道天泉-品牌文化志.pdf">下载 PDF</a>
+  </div>
+  <div class="read-progress" id="readProgress"></div>
+</header>
+
+<div class="drawer-mask" id="drawerMask"></div>
+
+<div class="shell">
+  <!-- ========== 左侧章节目录 ========== -->
+  <aside class="sidebar" id="sidebar" aria-label="品牌文化志目录">
+    <div class="sidebar-head">
+      <span>目录 · CONTENTS</span>
+      <span>全33页</span>
+    </div>
+    <ul class="toc-list">
+      <li><a class="toc-link" href="#cover"><span><span class="toc-num">封</span>品牌文化志</span><span class="toc-pg">01</span></a></li>
+      <li><a class="toc-link" href="#frontispiece"><span><span class="toc-num">扉</span>源头有活水</span><span class="toc-pg">02</span></a></li>
+      <li><a class="toc-link" href="#preface"><span><span class="toc-num">序</span>卷首 · 写在前面</span><span class="toc-pg">03</span></a></li>
+      <li><a class="toc-link" href="#toc-spread"><span><span class="toc-num">目</span>全册目录一览</span><span class="toc-pg">04</span></a></li>
+
+      <li>
+        <a class="toc-link" href="#ch1"><span><span class="toc-num">壹</span>品牌典故</span><span class="toc-pg">05</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch1-siju">四句教 · 天泉证道</a></li>
+          <li><a href="#ch1-zhuxi">半亩方塘 · 源头活水</a></li>
+          <li><a href="#ch1-flip">四字倒装与联句合流</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch2"><span><span class="toc-num">贰</span>水源传奇</span><span class="toc-pg">10</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch2-spring">项山甑与高山自涌泉</a></li>
+          <li><a href="#ch2-yefang">王阳明招抚叶芳</a></li>
+          <li><a href="#ch2-xunwu">毛泽东寻乌调查</a></li>
+          <li><a href="#ch2-summary">两座精神丰碑</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch3"><span><span class="toc-num">叁</span>以水载道</span><span class="toc-pg">16</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch3-dao">道家 · 水有七德</a></li>
+          <li><a href="#ch3-ru">儒家 · 孟子与荀子</a></li>
+          <li><a href="#ch3-shi">释家 · 禅门水月</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch4"><span><span class="toc-num">肆</span>文化内涵</span><span class="toc-pg">20</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch4-zheng">拆解「证」字与光门</a></li>
+          <li><a href="#ch4-gewu">以证格物 · 以道致知</a></li>
+          <li><a href="#ch4-chengyi">以诚意为天 · 以正心为泉</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch5"><span><span class="toc-num">伍</span>品牌标识</span><span class="toc-pg">24</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch5-tong">童心田题字与了凡四训</a></li>
+          <li><a href="#ch5-emblem">花窗徽标 · 星图 · 山脉</a></li>
+          <li><a href="#ch5-purple">紫色四喻与紫阳伏笔</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch6"><span><span class="toc-num">陆</span>品牌愿景</span><span class="toc-pg">28</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch6-tongzhou">公益读书会与智慧彼岸</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a class="toc-link" href="#ch7"><span><span class="toc-num">柒</span>品牌定位</span><span class="toc-pg">30</span></a>
+        <ul class="toc-sub">
+          <li><a href="#ch7-pyramid">四重含义与定位金字塔</a></li>
+          <li><a href="#ch7-system">品牌话语体系与场景</a></li>
+        </ul>
+      </li>
+
+      <li><a class="toc-link" href="#treasure"><span><span class="toc-num">附</span>藏珍页 · 品牌海报</span><span class="toc-pg">33</span></a></li>
+    </ul>
+
+    <div class="sidebar-foot">
+      <a href="tianquan-brand-culture.pdf" download="证道天泉-品牌文化志.pdf">下载珍藏版 PDF（全 33 页）</a>
+      <a href="../index.html">返回证道天泉官网</a>
+    </div>
+  </aside>
+
+  <!-- ========== 主内容阅读区 ========== -->
+  <main class="main">
+
+    <!-- ==================== 第 01 页：封面 ==================== -->
+    <section id="cover" class="plate-purple">
+      <div class="plate-frame">
+        <div class="plate-frame-inner">
+          <div class="cover-eyebrow">东江源 · 高山自涌泉</div>
+          <img class="cover-seal-logo" src="../logo_gold.png" alt="证道天泉徽标">
+          <div class="cover-title-row">
+            <img class="cover-calligraphy" src="../brand-calligraphy-h.png" alt="证道天泉">
+            <span class="seal-stamp" aria-label="感恩印章">感恩</span>
+          </div>
+          <div class="cover-verse"><span class="v-part">为善去恶是格物</span><span class="v-dot">·</span><span class="v-part">为有源头活水来</span></div>
+          <div class="gold-rule"></div>
+          <h1 class="cover-book-title">品牌文化志</h1>
+          <div class="cover-book-sub">品牌文化手册 · 珍藏版</div>
+          <div class="cover-motto"><span class="m-part">源正</span> · <span class="m-part">性清</span> · <span class="m-part">利物而不争</span></div>
+          <div class="cover-meta">
+            <span>题字 · 童心田</span>
+            <span>水源 · 江西寻乌东江源 &nbsp;｜&nbsp; 出品 · 白沙星社</span>
+          </div>
+          <div class="cover-actions">
+            <a class="cover-btn cover-btn-primary" href="#preface">开始顺读</a>
+            <a class="cover-btn cover-btn-ghost" href="#toc-spread">翻阅目录</a>
+            <a class="cover-btn cover-btn-ghost" href="#treasure">直达藏珍页</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第 02 页：扉页 ==================== -->
+    <section id="frontispiece" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">扉页 · 02</span>
+      </div>
+      <div class="frontispiece-grid">
+        <div>
+          <div class="photo-frame-gold">
+            <img src="assets/bottle-purple.jpg" alt="证道天泉 · 拱形紫标瓶身实拍" data-zoom="证道天泉 · 拱形紫标瓶身实拍">
+          </div>
+          <div class="photo-cap" style="text-align:center">证道天泉 · 拱形紫标瓶身实拍</div>
+        </div>
+        <div class="front-right">
+          <div class="vert-couplet">
+            <div class="vert-col">源头有活水</div>
+            <div class="front-seal-wrap">
+              <div class="vert-col">心中有良知</div>
+              <span class="seal-stamp seal-stamp-lg" aria-label="恭敬印章">恭敬</span>
+            </div>
+          </div>
+          <p class="front-dedication">
+            五百年后，我们以一泉清水，<br>
+            致敬那场「天泉证道」。
+          </p>
+          <div class="gold-rule" style="width:76px;margin:20px auto 14px"></div>
+          <div style="font-family:var(--sans);font-size:12px;letter-spacing:.32em;color:var(--ink-dim)">
+            证 道 天 泉 · 品 牌 文 化 志
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第 03 页：卷首 ==================== -->
+    <section id="preface" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">卷首 · 写在前面 · 03</span>
+      </div>
+      <div class="kicker">PREFACE</div>
+      <h2 class="ch-title">一半在山水，一半在心上</h2>
+      <div class="gold-rule" style="margin:18px 0 28px;width:72px"></div>
+
+      <p>把一瓶水读厚，靠的不是形容词，而是它的来处。</p>
+      <p>「证道天泉」四个字，一半在山水，一半在心上。</p>
+      <p>
+        <b>山水的一半，在江西寻乌。</b>那是东江的发源地。自 1965 年东深供水工程通水以来，一江清水越岭过峡，滋养着香港与大湾区的万千人家，而江水的第一滴，正从寻乌海拔 1500 余米的高山岩缝里涌出。这片山水还很「厚」：五百年前，王阳明在这里招抚叶芳、兴学立教；近一百年前，毛泽东又在这里蹲下来，开出十多天调查会，写下《寻乌调查》。
+      </p>
+      <p>
+        <b>心上的一半，在浙江绍兴。</b>明嘉靖六年（1527 年），阳明先生启程赴广西前夜，在府邸天泉桥上为弟子留下「四句教」，史称「天泉证道」。一个「证」字，从此有了桥梁；而南宋朱熹写下「为有源头活水来」，又给「泉」字接上了文脉。
+      </p>
+      <p>
+        把桥上的那一点灵明、山上的那一泓活水装进同一个名字里，便是「证道天泉」。这册小书想做的，不是把一瓶水说得多玄，而是把它背后的桥、山、诗、字、人与心愿，原原本本地讲给你听。你可以从头顺读，看它怎样从一个名字长成一套道理；也可以随手翻开任何一章——每一章，都是一扇独立的门。
+      </p>
+
+      <div class="center-quote">
+        读一瓶水，也是读一段山水；读它的名字，也是照见自己的心。
+      </div>
+
+      <div class="tri-guide">
+        <div class="tri-item">
+          <h4>顺读 · 七章</h4>
+          <p>从名字来历一路读到品牌定位，像走一条有山有水有桥的路。</p>
+        </div>
+        <div class="tri-item">
+          <h4>慢读 · 引文</h4>
+          <p>古诗文与史料均注明出处，粗体为文眼，只读粗体也能通其意。</p>
+        </div>
+        <div class="tri-item">
+          <h4>带走 · 藏珍</h4>
+          <p>卷末第 33 页为纯画面藏珍页，可保存原图或截屏转赠友人。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第 04 页：目录 ==================== -->
+    <section id="toc-spread" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">目录 · 04</span>
+      </div>
+      <div class="kicker">CONTENTS</div>
+      <h2 class="ch-title">目 录</h2>
+      <div class="book-toc">
+        <a class="book-toc-row" href="#ch1">
+          <div class="bt-num">壹</div>
+          <div class="bt-main">
+            <div class="bt-title">品牌典故<span>天泉证道与为有源头活水来</span></div>
+            <div class="bt-desc">天泉桥上的四句教 · 半亩方塘 · 四字倒装与双源合流</div>
+          </div>
+          <div class="bt-pg">05</div>
+        </a>
+        <a class="book-toc-row" href="#ch2">
+          <div class="bt-num">贰</div>
+          <div class="bt-main">
+            <div class="bt-title">水源传奇<span>东江源的高山与人间史</span></div>
+            <div class="bt-desc">供港源头与高山自涌泉 · 王阳明招抚叶芳 · 毛泽东寻乌调查</div>
+          </div>
+          <div class="bt-pg">10</div>
+        </a>
+        <a class="book-toc-row" href="#ch3">
+          <div class="bt-num">叁</div>
+          <div class="bt-main">
+            <div class="bt-title">以水载道<span>三教论水，终归一心</span></div>
+            <div class="bt-desc">道家水之七德 · 孟子观水与荀子水德 · 禅门水月与照见</div>
+          </div>
+          <div class="bt-pg">16</div>
+        </a>
+        <a class="book-toc-row" href="#ch4">
+          <div class="bt-num">肆</div>
+          <div class="bt-main">
+            <div class="bt-title">文化内涵<span>十六字心法解</span></div>
+            <div class="bt-desc">「证」字正源 · 以证格物 · 以道致知 · 以诚意为天 · 以正心为泉</div>
+          </div>
+          <div class="bt-pg">20</div>
+        </a>
+        <a class="book-toc-row" href="#ch5">
+          <div class="bt-num">伍</div>
+          <div class="bt-main">
+            <div class="bt-title">品牌标识<span>字、缘、图、色的讲究</span></div>
+            <div class="bt-desc">童心田题字与了凡四训 · 花窗徽标与铭文 · 水瓶座与山脉 · 紫色</div>
+          </div>
+          <div class="bt-pg">24</div>
+        </a>
+        <a class="book-toc-row" href="#ch6">
+          <div class="bt-num">陆</div>
+          <div class="bt-main">
+            <div class="bt-title">品牌愿景<span>结缘千家万户，共赴智慧彼岸</span></div>
+            <div class="bt-desc">一万个家庭与一千家企业 · 公益读书分享会 · 智慧彼岸</div>
+          </div>
+          <div class="bt-pg">28</div>
+        </a>
+        <a class="book-toc-row" href="#ch7">
+          <div class="bt-num">柒</div>
+          <div class="bt-main">
+            <div class="bt-title">品牌定位<span>智慧之泉</span></div>
+            <div class="bt-desc">四重智慧之义 · 定位金字塔 · 品牌话语体系一览</div>
+          </div>
+          <div class="bt-pg">30</div>
+        </a>
+        <a class="book-toc-row" href="#treasure">
+          <div class="bt-num">附</div>
+          <div class="bt-main">
+            <div class="bt-title">藏珍页<span>一页读懂证道天泉</span></div>
+            <div class="bt-desc">纯画面无页眉页脚 · 专为收藏与分享设计</div>
+          </div>
+          <div class="bt-pg">33</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================== 第一章：品牌典故（第 05–09 页） ==================== -->
+    <section id="ch1" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">壹 · 品牌典故 · 05</span>
+      </div>
+      <div class="kicker">第一章 · THE STORY OF THE NAME</div>
+      <div class="ch-head">
+        <h2 class="ch-title">品牌典故</h2>
+        <span class="seal-stamp">证道</span>
+      </div>
+      <div class="ch-sub">天泉证道与为有源头活水来：一个名字的两条源流</div>
+      <div class="ch-divider"></div>
+
+      <h4 class="minor-h">嘉靖六年的那一夜</h4>
+      <p>
+        明嘉靖六年（1527 年，岁次丁亥），晚年的王阳明先生受朝廷之命，以南京兵部尚书、都察院左都御史的身份总督两广及江西、湖广军务，即将远赴广西，平定思恩、田州之乱。启程前的最后一夜，在绍兴府邸天泉桥上，他没有闭门谢客，而是给两位高足上了最后一课。
+      </p>
+      <p>
+        这一课的缘起，是弟子间一场关于「四句教」的争论。四句教是心学的总纲，可越是总纲，越容易引起分歧：到底怎样理解「无善无恶」，又怎样落手修行？
+      </p>
+
+      <div class="two-col">
+        <div class="col-box">
+          <h4>王畿（号龙溪）·「四无」之见</h4>
+          <p>
+            龙溪认为：既然心体是「无善无恶」的，那么由心而生的意、知、物，也当作无善无恶看。若能直接在源头悟入，功夫便只在直悟本体这一处——重在「悟」。
+          </p>
+        </div>
+        <div class="col-box">
+          <h4>钱德洪 ·「四有」之见</h4>
+          <p>
+            德洪认为：人心虽有本体，却有日积月累的习心染着。意念一起，善恶已分，若不作「为善去恶」的实落功夫，只讲顿悟容易落空。四句教立为教法，不可轻改——重在「修」。
+          </p>
+        </div>
+      </div>
+
+      <p>
+        两人各执一端，相持不下，便一同到桥上请老师裁断。阳明的回答，出乎「争个输赢」的意料。他没有判定谁对谁错，而是说了一句光照千古的话：
+      </p>
+
+      <div class="center-quote">
+        二君之见，正好相资为用，不可各执一边。
+      </div>
+
+      <p>
+        在先生眼里，「四无」与「四有」本是一体的两面：资质高明者可以从本源直悟，习气未除者仍需在念头上为善去恶；一个帮我们往上看清心的本体，一个帮我们往下走稳修行的脚步。任何一边丢了另一边，道就偏了。<b>真正的道，不在偏执一端，而在圆融贯通、落实践行。</b>
+      </p>
+      <p class="note-small">
+        〔小注〕事见《传习录》卷下钱德洪所记及《王阳明年谱》。天泉桥在绍兴王阳明故居（新建伯府邸）内，故址在今绍兴阳明故里一带。桥本无声，因一场论道而不朽。
+      </p>
+    </section>
+
+    <!-- 第 06 页：四句教深紫典藏页 -->
+    <section id="ch1-siju" class="plate-purple">
+      <div class="plate-frame">
+        <div class="plate-frame-inner">
+          <div class="siju-plate-title">四 句 教</div>
+          <div class="siju-plate-en">THE FOUR VERSES OF WANG YANGMING</div>
+          <div class="siju-vert-grid">
+            <div class="siju-vert-col">无善无恶心之体</div>
+            <div class="siju-vert-col">有善有恶意之动</div>
+            <div class="siju-vert-col">知善知恶是良知</div>
+            <div class="siju-vert-col">为善去恶是格物</div>
+          </div>
+          <div class="siju-src">明 · 王 阳 明 &nbsp;｜&nbsp; 《 传 习 录 》 卷 下</div>
+          <div class="gold-rule" style="width:96px"></div>
+          <p class="siju-comment">
+            「无善无恶」说心体本来的清明，「为善去恶」说面对万事的功夫。<br>
+            先生当晚最要紧的叮嘱，是「相资为用」——<br>
+            上根不执空，下学不违道；既不落空，也不着相。<br>
+            这一夜桥上的圆融，五百年后，化作了一瓶水的名字。
+          </p>
+          <div class="siju-foot">天 泉 证 道 · 绍 兴</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 07–09 页：朱熹半亩方塘、四字倒装与联句合流 -->
+    <section id="ch1-zhuxi" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">壹 · 品牌典故 · 07–09</span>
+      </div>
+
+      <div class="sub-kicker">典故之二 · 朱熹《观书有感二首 · 其一》</div>
+      <h3 class="sub-title">为有源头活水来：半亩方塘的本源之问</h3>
+      <div class="sub-rule"></div>
+
+      <div class="poem-box">
+        <div class="poem-lines">
+          半亩方塘一鉴开，天光云影共徘徊。<br>
+          问渠那得清如许？为有源头活水来。
+        </div>
+        <div class="poem-author">南宋 · 朱熹《观书有感二首 · 其一》</div>
+      </div>
+
+      <p>
+        诗题叫「观书」，写的却不只是读书，而是借一方池塘说清了一个做人的根本问题：<b>为什么有人越活越清明，有人却越活越浑浊？</b>答案，藏在四句诗的四处意象里。
+      </p>
+
+      <div class="two-col">
+        <div class="col-box">
+          <h4>半亩方塘 · 心量与器局</h4>
+          <p>塘不必大，半亩足矣。要紧的是它能不能成为一面容得下天光云影的「方塘」，而不是一场雨就来、两天晴就干了的浮萍积水。心量有定，方能涵容。</p>
+        </div>
+        <div class="col-box">
+          <h4>一鉴开 · 澄明如镜的心体</h4>
+          <p>「鉴」是镜子，「开」是打开。水面澄澈不动，才像一面打开的明镜，把天光云影清清楚楚照进来。心若浑浊，看万事都隔着一层雾。</p>
+        </div>
+        <div class="col-box">
+          <h4>问渠那得 · 向根源处发问</h4>
+          <p>「渠」是它。朱熹不只赞叹水清的结果，还要追问一句「那得清如许」——清，从来不是无缘无故发生的。看一件事好，要去找它好在哪里；看人清明，要问他的源头何在。</p>
+        </div>
+        <div class="col-box">
+          <h4>源头活水 · 全在一个「活」字</h4>
+          <p>源头一旦枯竭，方塘便成一潭死水；源头常涌常新，方塘便日日清澈。人的学问、德行与良知，同样不是靠一次突击就能保住的存量，而是需要源源不绝的活水。</p>
+        </div>
+      </div>
+
+      <div class="center-quote">
+        清是结果，源是原因。源头常活，方塘常清；心源常活，良知常明。
+      </div>
+
+      <div class="callout-warm">
+        <div class="cw-title">闲笔伏笔 · 朱子诗里还藏着一个「紫」字</div>
+        <p>
+          朱熹另有一首传诵极广的诗：「胜日寻芳泗水滨，无边光景一时新。等闲识得东风面，<b>万紫千红总是春</b>。」（《春日》）而他本人还有一个广为人知的别号——<b>「紫阳」</b>，后人因之尊称其为「紫阳先生」。
+        </p>
+        <p>
+          姓朱的夫子，别号与名句里偏偏都有「紫」。请先记住这个字，留到<a href="#ch5-purple" style="color:var(--purple);font-weight:700">第五章讲瓶身颜色</a>时，自会明白它与阳明先生的关系。
+        </p>
+      </div>
+
+      <!-- 第 08 页 -->
+      <div id="ch1-flip" class="sub-section">
+        <div class="sub-kicker">典故之三 · 四字倒装</div>
+        <h3 class="sub-title">从「天泉证道」到「证道天泉」</h3>
+        <div class="sub-rule"></div>
+        <p>
+          典故原名「天泉证道」，品牌名作「证道天泉」。「证道」与「天泉」四字对调，一字未增，一字未减，意思却完成了一次跃升。
+        </p>
+
+        <div class="flip-compare">
+          <div class="flip-card">
+            <h4>天泉证道</h4>
+            <div class="fc-tag">典故原名 · 记一段公案，重在历史</div>
+            <p>「天泉」是桥名、是地名，「证道」是在这里印证大道。它记录的是五百年前那一夜真实发生过的事——一桥、一夜、两位弟子、四句教。</p>
+          </div>
+          <div class="flip-arrow">→</div>
+          <div class="flip-card after">
+            <h4>证道天泉</h4>
+            <div class="fc-tag">品牌之名 · 立一句愿心，重在当下</div>
+            <p>「证道」提到前面，成为动作；「天泉」放在后面，成为归宿。唯有去证、去行，方得至清之泉——由桥上一段别人的故事，变成每个人可行的方法。</p>
+          </div>
+        </div>
+
+        <p>
+          把动作放在前、果证放在后，正暗合了朱子诗的因果结构：清是结果，源是原因；同样地，道是归宿，证是通向它的那条路。名字里的四个字，各有分量，也各有出处。
+        </p>
+
+        <div class="char-grid">
+          <div class="char-card">
+            <div class="big-char">证</div>
+            <div class="char-sub">言 ＋ 正</div>
+            <p>印证与践行，<br>也是扶正与谏正</p>
+          </div>
+          <div class="char-card">
+            <div class="big-char">道</div>
+            <div class="char-sub">良知大道</div>
+            <p>万物共由之路，<br>也是天地法则</p>
+          </div>
+          <div class="char-card">
+            <div class="big-char">天</div>
+            <div class="char-sub">天光与诚意</div>
+            <p>天泉桥上的天光，<br>也是诚者天之道</p>
+          </div>
+          <div class="char-card">
+            <div class="big-char">泉</div>
+            <div class="char-sub">活水与正心</div>
+            <p>高山自涌之泉，<br>也是心中正源</p>
+          </div>
+        </div>
+
+        <div class="center-quote">
+          「证」是印证，「道」是方向，「天泉」既是那一夜的思想清泉，也是天然自涌的活水——<br>
+          道是方向，证是功夫。
+        </div>
+      </div>
+
+      <!-- 第 09 页 -->
+      <div class="sub-section">
+        <div class="sub-kicker">典故之四 · 两大典故的合流</div>
+        <h3 class="sub-title">一副联句，两条源头</h3>
+        <div class="sub-rule"></div>
+        <p>
+          品牌把「为善去恶是格物」与「为有源头活水来」并置为首句联句。这两句话放在一起，是<b>阳明与朱子跨越三百年的握手</b>。
+        </p>
+
+        <div class="couplet-split">
+          <div>
+            <p>
+              <b>「为善去恶是格物」讲工夫，回答「怎么修」。</b>出自四句教末句。天理不在书本之外，就在一念善恶的去取之间；这是心学落在手上的功夫。
+            </p>
+            <p>
+              <b>「为有源头活水来」讲本源，回答「何以清」。</b>出自朱子诗。清水不竭，只因源头不断涌流；学问与德行，都要向源头处去滋养。
+            </p>
+            <p>
+              一个管脚下的功夫，一个管源头的活水。缺了活水，工夫容易做成枯坐死修；缺了去恶的工夫，活水也会渐渐被泥沙淤住。<b>本与末，就这样在一副联句里齐了。</b>
+            </p>
+          </div>
+          <div>
+            <div class="couplet-plaque">
+              <div class="couplet-plaque-in">
+                <div class="couplet-cols">
+                  <div class="couplet-col">
+                    <div class="c-text">为善去恶是格物</div>
+                    <div class="c-who">王 阳 明</div>
+                  </div>
+                  <div class="couplet-col">
+                    <div class="c-text">为有源头活水来</div>
+                    <div class="c-who">朱 熹</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="photo-cap" style="text-align:center">品牌文化联句（右起读）</div>
+          </div>
+        </div>
+
+        <p>
+          朱子教人顺着活水追源，阳明教人从良知处证道。一个向外追索学问的源头，一个向内体认心里的本源，到了证道天泉这一瓶水上，两条路合成了一条。
+        </p>
+
+        <div class="center-quote">
+          看得见的源，在寻乌的高山；<br>
+          看不见的源，在每个人的心里。
+        </div>
+
+        <div class="callout-warm" style="text-align:center;border-left:none;border-top:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold)">
+          <div style="font-size:21px;color:var(--purple);letter-spacing:.16em;font-weight:700;margin-bottom:6px">
+            源头有活水，心中有良知。
+          </div>
+          <p style="text-align:center;font-size:14px;color:var(--ink-sub)">
+            外有东江源之活水，内有良知心源之活水——前半句属于朱子，后半句属于阳明。
+          </p>
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch2">水源传奇</a>
+          <span>名字里的「天泉」是一座桥，装进瓶里的这一泓清泉，又来自哪一座山？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第二章：水源传奇（第 10–15 页） ==================== -->
+    <section id="ch2" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">贰 · 水源传奇 · 10–15</span>
+      </div>
+
+      <figure class="figure-wide">
+        <div class="img-crop crop-waterfall">
+          <img src="../img-waterfall.jpg" alt="东江源瀑布" data-zoom="东江源瀑布——一江清水的第一滴，从江西寻乌的群山深处出发">
+        </div>
+        <figcaption class="photo-cap">▪ 东江源瀑布——一江清水的第一滴，从江西寻乌的群山深处出发（图片来源：品牌方提供）</figcaption>
+      </figure>
+
+      <div class="kicker">第二章 · THE LEGEND OF THE WATER</div>
+      <div class="ch-head">
+        <h2 class="ch-title">水源传奇</h2>
+        <span class="seal-stamp">源清</span>
+      </div>
+      <div class="ch-sub">水有来处：一泓高山自涌泉与两段求实史话</div>
+      <div class="ch-divider"></div>
+
+      <p>
+        一瓶水敢讲文化故事，前提只有一条：水本身得是好水。证道天泉的水源地，在<b>东江的发源地——江西寻乌</b>。
+      </p>
+      <p>
+        东江是珠江水系三大支流之一，更是供应香港饮用水的重要生命之源。自 <b>1965 年东深供水工程</b>通水以来，东江水跨越山川，滋养着香港与粤港澳大湾区千万人家。寻乌地处赣、闽、粤三省交界，山地重叠、水网初生，1914 年由古长宁县定名为寻乌县。
+      </p>
+      <p>
+        这里的山，既是自然的屏障，也是历史的现场。五百年前，王阳明巡抚南赣，在这片山水间招抚叶芳、兴学立教；四百多年后，毛泽东又在这里做社会调查、求真求实。<b>一座寻乌，叠着两层中国人的精神史。</b>
+      </p>
+
+      <div class="stats-bar">
+        <div class="stats-item"><b>1500+米</b><span>水源海拔高度</span></div>
+        <div class="stats-item"><b>95%+</b><span>源区森林覆盖率</span></div>
+        <div class="stats-item"><b>自涌泉</b><span>天然出水方式</span></div>
+        <div class="stats-item"><b>白沙星社</b><span>品牌出品方</span></div>
+      </div>
+
+      <!-- 第 11 页 -->
+      <div id="ch2-spring" class="sub-section">
+        <div class="sub-kicker">水源 · 项山甑与天然自涌泉</div>
+        <h3 class="sub-title">水从 1500 米高山无人区来</h3>
+        <div class="sub-rule"></div>
+
+        <figure class="figure-wide">
+          <div class="img-crop crop-mountain">
+            <img src="../img-mountain.jpg" alt="寻乌东江源群峰项山甑" data-zoom="寻乌东江源群峰——山有脉，水有源">
+          </div>
+          <figcaption class="photo-cap">▪ 寻乌东江源群峰——山有脉，水有源（图片来源：品牌方提供）</figcaption>
+        </figure>
+
+        <h4 class="minor-h">一脚踏三省：项山甑的云雾与岩层</h4>
+        <p>
+          寻乌境内第一高峰<b>项山甑</b>，海拔 <b>1529.8 米</b>。山顶巨石嶙峋、地势雄峙，素有「一脚踏三省」之势。连绵高山涵养着超过 95% 的森林植被，远离城市与工业喧嚣——就在这海拔 1500 余米的高山无人区深处，藏着证道天泉的取水点。
+        </p>
+
+        <h4 class="minor-h">为什么反复强调「自涌泉」三个字？</h4>
+        <p>
+          「自涌」二字，说到底是水的出身不同。普通井水需要水泵往下抽，而<b>自涌泉是承压地下水在自身岩层压力下自然出露的泉水</b>——雨水渗入高山后，在地下岩层里经历漫长的渗透、矿化与天然过滤，最终循着岩缝自己涌上地面。<b>不抽取、不增压、少干预，涌出即鲜活。</b>
+        </p>
+        <p>
+          水过深层岩层，像经过一道大地慢慢打磨的筛子：杂质被滤去，适量的矿物元素被留下，成就了它清冽、柔和、软硬适中的口感底色。
+        </p>
+
+        <div class="callout-warm">
+          <p>
+            <b>选择这股水的人，是白沙星社。</b>证道天泉由白沙星社出品。白沙星社把这股高山活水带出深山，也愿守住它原本的清冽与本味。
+          </p>
+          <p>文化可以赋予一瓶水意义，但只有一方好山好水，才托得住这些意义。</p>
+        </div>
+      </div>
+
+      <!-- 第 12–13 页：劝降叶芳 -->
+      <div id="ch2-yefang" class="sub-section">
+        <div class="sub-kicker">寻乌史话 · 王阳明招抚叶芳（上）</div>
+        <h3 class="sub-title">劝降叶芳：收复的不只是山头，更是人心</h3>
+        <div class="sub-rule"></div>
+
+        <figure class="figure-art">
+          <img src="../img-yangming.png" alt="《天泉招安图》" data-zoom="《天泉招安图》——先生端坐石案，叶芳俯首献刀（品牌方 AI 绘制示意插画）">
+          <figcaption class="photo-cap">▪ 《天泉招安图》——先生端坐石案，叶芳俯首献刀（品牌方 AI 绘制示意插画，非历史照片）</figcaption>
+        </figure>
+
+        <p>
+          <b>先看清叶芳是谁。</b>叶芳，又名叶廷芳，自号「满总」，原粤东兴宁人，统率部众七千、分为七哨，号「黄乡兵」，屯聚于黄乡山区——与寻乌山水相接。明正德年间，赣、闽、粤交界群山绵延，官府与民间武装冲突不断，地方久不得安。
+        </p>
+        <p>
+          <b>正德十二年（1517 年）正月，王阳明到任南赣巡抚、提督军务。</b>面对叶芳这支实力雄厚的武装，他没有一味穷剿，而是选择了更难的一条路：<b>剿抚并用、推诚相待、以文化人</b>，于当年招抚叶芳及其部众。寻乌地方文献亦将 1517 年黄乡兵接受招抚，记作乡土的历史记忆。
+        </p>
+
+        <h4 class="minor-h">这一抚，抚出的不是降卒，是一股可以改过的力量</h4>
+        <p>
+          受抚后叶芳部随先生南征北战：正德十二年十月征横水、桶冈；十三年正月征三浰，连破多处、战果居诸军之首；龙子岭之战先锋被围，叶芳又率先领兵救援、扭转战局。
+        </p>
+        <p>
+          更难得的是先生待他们的心肠。他在南赣公移中告诉归附者：「如叶芳……吾今只与良民一概看待，尔等岂不闻知？」从前刀兵相向的人，他当良民看待；平乱之后，他又兴社学、立《南赣乡约》、奏设县治，要「变盗贼强梁之区，为礼义冠裳之地」。
+        </p>
+
+        <div class="center-quote">刀兵只能让人低头，教化才能让人回心。</div>
+
+        <!-- 第 13 页 -->
+        <div class="sub-kicker" style="margin-top:34px">寻乌史话 · 王阳明招抚叶芳（下）</div>
+        <h3 class="sub-title">十年之后，一纸亲笔公文作证</h3>
+        <div class="sub-rule"></div>
+        <p>
+          故事最动人的部分，不在招降的那一天，而在<b>十年之后</b>。没有浮华的颂词，只有一封王阳明亲笔写下的公文，替这段跨越十年的知遇作了证。
+        </p>
+
+        <div class="timeline-3">
+          <div class="tl-item">
+            <div class="tl-year">1517</div>
+            <h4>推诚受抚</h4>
+            <p>正德十二年招抚叶芳七千部众。不以降卒轻之，授以自新的道路。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">1519</div>
+            <h4>坚辞贼贿</h4>
+            <p>宁王朱宸濠发动叛乱，以重金贿赂叶芳欲借其兵。叶芳不为所动，守住大义。</p>
+          </div>
+          <div class="tl-item">
+            <div class="tl-year">1527</div>
+            <h4>天泉同年</h4>
+            <p>天泉证道这一年，叶芳部将曾德礼率兵四千相随助战；先生写公文褒奖旧部。</p>
+          </div>
+        </div>
+
+        <p>
+          请特别记住第三格的年份：<b>嘉靖六年，1527 年</b>。这一年，阳明先生在天泉桥上向弟子讲「为善去恶是格物」；也是这一年，他挥师远征广西，叶芳遣部将曾德礼率兵四千相随。当年十一月（通行纪年月份或记十月），先生专门写下《牌谕安远县旧从征义官叶芳等》。
+        </p>
+
+        <blockquote class="quote-block">
+          「尔叶芳等乃能率领兵夫，来随帐下奋勇杀贼，效劳为多。后遭宁藩之变，尔叶芳又能坚辞贼贿，一闻本爵起调牌到，当即统领曾德礼等及部下兵众，昼夜前来，远赴国难。一念忠义，诚有可嘉。」
+          <cite>—— 王阳明《牌谕安远县旧从征义官叶芳等》，嘉靖六年（1527 年）</cite>
+        </blockquote>
+
+        <p>
+          十年，足以冲淡多少当年的恩情与誓言。可先生远征在即，心里记挂的仍是这个「回头的人」。当年被世道称作「贼」的人，十年后成了老师笔下「一念忠义，诚有可嘉」的人。
+        </p>
+        <p>
+          把两件事放在同一年看，意味深长：在天泉桥上，先生教人「为善去恶」；在百里之外的军务文书里，他亲手写下了一个凡人「改过迁善」的证明。叶芳这十年，就是「致良知、破心中贼」在一个人身上走出来的证据。<b>这瓶水取名「证道」，与这段「由邪归正」的旧事，血脉相通。</b>
+        </p>
+
+        <figure class="figure-wide" style="margin-top:22px;margin-bottom:0">
+          <div class="img-crop crop-stream">
+            <img src="../img-stream.jpg" alt="寻乌高山清溪" data-zoom="寻乌高山清溪——山高水长，见证一段跨越十年的知遇与信义">
+          </div>
+          <figcaption class="photo-cap">▪ 寻乌高山清溪——山高水长，见证一段跨越十年的知遇与信义（品牌方提供）</figcaption>
+        </figure>
+      </div>
+
+      <!-- 第 14 页：寻乌调查 -->
+      <div id="ch2-xunwu" class="sub-section">
+        <div class="sub-kicker">寻乌求实 · 毛泽东《寻乌调查》</div>
+        <h3 class="sub-title">寻乌调查：没有调查，没有发言权</h3>
+        <div class="sub-rule"></div>
+
+        <figure class="figure-art">
+          <img src="../img-diaocha.png" alt="《寻乌调查图》" data-zoom="《寻乌调查图》——八仙桌旁的调查会（品牌方 AI 绘制示意插画）">
+          <figcaption class="photo-cap">▪ 《寻乌调查图》——八仙桌旁的调查会（品牌方 AI 绘制示意插画，非历史照片）</figcaption>
+        </figure>
+
+        <p>
+          <b>1930 年 5 月，寻乌县城来了一位不肯只「拿本本」的调查者。</b>毛泽东率红四军攻克并进驻寻乌县城。那时红军中教条主义思想滋长，有人开口闭口「拿本本来」。毛泽东没有坐在屋子里翻书本，而是在中共寻乌县委书记<b>古柏</b>的协助下扎了下来，进行二十多天大规模社会调查，<b>接连开了十多天调查会</b>。
+        </p>
+        <p>
+          调查的方法很「土」，土到见真。他把商人、农民、手工业者、店员、教员、区乡干部请到一起，亲口问、亲手记：来座谈的有 59 岁的杂货店主郭友梅、51 岁的县苏维埃职员范大明，也有 27 岁的乡苏维埃主席刘亮凡。他还走进县城的杂货店、豆腐店、理发店和圩场去看、去问。
+        </p>
+
+        <div class="two-col">
+          <div class="col-box">
+            <h4>细到 131 种洋货</h4>
+            <p>后来整理成稿的《寻乌调查》共 5 章 39 节、8 万余字。细到一家杂货店经营的 131 种洋货逐一记录，祠堂怎样分谷分肉、佃户交几成租，桩桩件件皆有实据。</p>
+          </div>
+          <div class="col-box">
+            <h4>一篇丢了三十年的文章</h4>
+            <p>同在 1930 年 5 月，毛泽东写出《调查工作》，在转战中遗失三十年。1961 年失而复得，他说心疼得像「丢了小孩子一样」，后改名《反对本本主义》。</p>
+          </div>
+        </div>
+
+        <blockquote class="quote-block">
+          「一切结论产生于调查情况的末尾，而不是在它的先头。」<br>
+          「调查就像『十月怀胎』，解决问题就像『一朝分娩』。」
+          <cite>—— 毛泽东《反对本本主义》（原名《调查工作》），1930 年 5 月于寻乌；文中有名言「没有调查，没有发言权」</cite>
+        </blockquote>
+
+        <p>
+          不肯在源头与事实上「十月怀胎」，就没有资格在结论上指手画脚。守一方水源、做一个品牌，又何尝不是同一篇功课？
+        </p>
+      </div>
+
+      <!-- 第 15 页：水源小结 -->
+      <div id="ch2-summary" class="sub-section">
+        <div class="sub-kicker">水源小结 · 求真求实的地方性格</div>
+        <h3 class="sub-title">两座精神丰碑，一个「证」字</h3>
+        <div class="sub-rule"></div>
+        <p>
+          同一片寻乌山水，相隔四百多年，给了中国人两份功课：一份是王阳明教的<b>「向内问心」</b>，一份是毛泽东教的<b>「向外求实」</b>。放在一起看，恰好照见了「证道天泉」四个字的立身之道。
+        </p>
+
+        <div class="table-wrap">
+          <table class="book-table">
+            <thead>
+              <tr>
+                <th>维度</th>
+                <th>王阳明 · 南赣问心（1517—1527）</th>
+                <th>毛泽东 · 寻乌求实（1930）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="td-key">核心一问</td>
+                <td>怎样让人心归正？「破山中贼易，破心中贼难。」</td>
+                <td>怎样让结论可信？「没有调查，没有发言权。」</td>
+              </tr>
+              <tr>
+                <td class="td-key">方法路径</td>
+                <td>向内致良知，剿抚并用、以文化人</td>
+                <td>向外作调查，亲口问、亲手记，从事实末尾求结论</td>
+              </tr>
+              <tr>
+                <td class="td-key">对应条目</td>
+                <td><b>诚意、正心</b>——破心中贼，先正其心</td>
+                <td><b>格物、致知</b>——即物穷理，实事求是</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-warm" style="text-align:center;border-left:none;border-top:1.5px solid var(--gold);border-bottom:1.5px solid var(--gold)">
+          <div style="font-size:clamp(16px,2.4vw,20px);color:var(--purple);font-weight:700;letter-spacing:.12em;margin-bottom:8px">
+            向内 · 诚意正心 &nbsp;＋&nbsp; 向外 · 格物致知 &nbsp;＝&nbsp; 证
+          </div>
+          <p style="text-align:center">「诚意正心」让人不欺人，「格物致知」让人不自欺。</p>
+        </div>
+
+        <h4 class="minor-h">落到一瓶水上，就是三句经得起查验的话</h4>
+        <div class="tri-guide">
+          <div class="tri-item">
+            <h4>水源说得清</h4>
+            <p>取自东江源区、江西寻乌海拔 1500 余米高山无人区，水源地与取水方式明明白白。</p>
+          </div>
+          <div class="tri-item">
+            <h4>水质看得见</h4>
+            <p>天然自涌泉经深层岩层矿化过滤，口感清冽、软硬适中，批次检测、按标出厂。</p>
+          </div>
+          <div class="tri-item">
+            <h4>承诺做得到</h4>
+            <p>把水源地、水质与检测摊在阳光下——说到的经得起查，承诺的件件做实。</p>
+          </div>
+        </div>
+
+        <div class="center-quote" style="font-weight:500">
+          五百年前破山中贼、心中贼；一百年前破「本本」之迷。<br>
+          今天这瓶水，愿只破一件事：心里的蒙昧与口中的轻率。
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch3">以水载道</a>
+          <span>阳明问心、润之求实，都离不开一个「证」字；可这个道理，为什么偏偏要借一瓶「水」来说？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第三章：以水载道（第 16–19 页） ==================== -->
+    <section id="ch3" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">叁 · 以水载道 · 16–19</span>
+      </div>
+
+      <figure class="figure-wide">
+        <div class="img-crop crop-stream-tall">
+          <img src="../img-stream.jpg" alt="寻乌高山清溪" data-zoom="寻乌高山清溪——山高水长，源源不绝">
+        </div>
+        <figcaption class="photo-cap">▪ 寻乌高山清溪——山高水长，源源不绝（图片来源：品牌方提供）</figcaption>
+      </figure>
+
+      <div class="kicker">第三章 · WATER AS THE VESSEL OF DAO</div>
+      <div class="ch-head">
+        <h2 class="ch-title">以水载道</h2>
+        <span class="seal-stamp">载道</span>
+      </div>
+      <div class="ch-sub">三教论水：道言其德，儒言其源，释言其性</div>
+      <div class="ch-divider"></div>
+
+      <p style="font-size:18px;color:var(--purple);font-weight:600">道无形，水有形；道难言，水可饮、可鉴、可观。</p>
+      <p>
+        翻遍中国几千年的经典，你会发现一个奇妙的默契：<b>儒、释、道三家讲最深的道理时，不约而同都爱拿「水」来打比方。</b>为什么偏偏是水？因为道太高远、太抽象，说出来容易空；而水就在手边——它至柔却能穿石，往低处流却滋养万物，看似无色无味却能照见天地。把水看懂了，道就有了模样。
+      </p>
+
+      <div class="two-col">
+        <div class="col-box">
+          <h4>以止水为镜 · 心先要静</h4>
+          <p><b>「人莫鉴于流水而鉴于止水，唯止能止众止。」</b></p>
+          <p>流动浑浊的水照不见人影，只有静止澄澈的水才能照见万物（《庄子·德充符》）。人也是这样：先静下来、清下来，才照得见本来的自己。</p>
+        </div>
+        <div class="col-box">
+          <h4>柔水之力量 · 柔不是弱</h4>
+          <p><b>「天下莫柔弱于水，而攻坚强者莫之能胜。」</b></p>
+          <p>《道德经》第七十八章的话。水至柔，却没有谁能真正战胜它。不争，不是不为，而是以利他的方式做长久的功夫。</p>
+        </div>
+      </div>
+
+      <p class="note-small">
+        这一章，我们就顺着道、儒、释三条河走下去，看水怎样载起中国人最看重的人格与智慧；走到底，再回头看看证道天泉自己的十六个字。
+      </p>
+
+      <!-- 第 17 页：道家观水 -->
+      <div id="ch3-dao" class="sub-section">
+        <div class="sub-kicker">道家观水 · 《道德经》第八章</div>
+        <h3 class="sub-title">上善若水：水有七德</h3>
+        <div class="sub-rule"></div>
+
+        <blockquote class="quote-block">
+          「上善若水。水善利万物而不争，处众人之所恶，故几于道。居善地，心善渊，与善仁，言善信，政善治，事善能，动善时。夫唯不争，故无尤。」
+          <cite>—— 《道德经》第八章</cite>
+        </blockquote>
+
+        <p>
+          老子口中的最高善，长得像水。他一口气列出水的七种美德——经文称「七善」，后世称<b>「水之七德」</b>。仔细读完会发现，这哪里只是在说水，分明是在给做企业、做人立一面镜子。照在证道天泉身上，也照出了它的七重样子：
+        </p>
+
+        <div class="table-wrap">
+          <table class="book-table">
+            <thead>
+              <tr>
+                <th>七德</th>
+                <th>水性本义</th>
+                <th>映照在一瓶水上</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="td-key">一 · 居善地</td><td>甘居低处，善择其居</td><td>泉出高山而流向低处；品牌扎根源头、俯身做事，不居高凌人。</td></tr>
+              <tr><td class="td-key">二 · 心善渊</td><td>内心深沉澄静如渊</td><td>心如深水则不浮躁；静水深流，涵养定力与厚度。</td></tr>
+              <tr><td class="td-key">三 · 与善仁</td><td>给予万物而无偏爱</td><td>水滋养人从不挑人；润泽千家万户，不厚此薄彼。</td></tr>
+              <tr><td class="td-key">四 · 言善信</td><td>潮汛往复，期而不爽</td><td>水之往来最守信用，如期而至、分毫不爽；「证」字从言，正要以言立信。</td></tr>
+              <tr><td class="td-key">五 · 政善治</td><td>一碗水端平，至平至正</td><td>水面自然平，不迎合高低；以诚立制、以正服人。</td></tr>
+              <tr><td class="td-key">六 · 事善能</td><td>随物赋形，方圆皆宜</td><td>无固定之形，故能成万事；因势利导，善破难题。</td></tr>
+              <tr><td class="td-key">七 · 动善时</td><td>冬凝春融，应时而动</td><td>泉知时节、不违天时；知止知进，不盲动、不妄为。</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="center-quote">
+          七德之中，「言善信」最与「证」字相契——<br>
+          水之往来，期而不爽；人之所言，说到做到。
+        </div>
+      </div>
+
+      <!-- 第 18 页：儒家观水 -->
+      <div id="ch3-ru" class="sub-section">
+        <div class="sub-kicker">儒家观水 · 孟子与荀子</div>
+        <h3 class="sub-title">不盈科不行，源正而流清</h3>
+        <div class="sub-rule"></div>
+
+        <h4 class="minor-h">一、孟子观水：观水必观其澜，流水不盈科不行</h4>
+        <p style="color:var(--purple-mid)">「观水有术，必观其澜。日月有明，容光必照焉。流水之为物也，不盈科不行；君子之志于道也，不成章不达。」（《孟子·尽心上》）</p>
+        <p>
+          看水要看它壮阔的波澜，立志于道要看它是否根基深厚、气象成章。<b>「不盈科不行」</b>——流水不把途中的坑洼注满，就绝不往前流。放在一瓶水上，就是先把源头、过滤、检测、出品的每一个「科」踏踏实实注满，才配流进千家万户。
+        </p>
+
+        <h4 class="minor-h">二、性善如水：清与善，本是水的天性</h4>
+        <p style="color:var(--purple-mid)">「人性之善也，犹水之就下也。人无有不善，水无有不下。」（《孟子·告子上》）</p>
+        <p>
+          孟子回答「人性本善」时，借的也是水。人与水最相似的地方，在<b>本然的方向</b>：水向低、向清，人向恻隐、向良知。泥沙只是暂时搅进去的，澄淀之后，清仍然是水自己的清——这正是品牌相信「人人皆可证道」的水性根据。
+        </p>
+
+        <h4 class="minor-h">三、荀子《宥坐》：孔子观东流之水</h4>
+        <div class="table-wrap">
+          <table class="book-table">
+            <thead>
+              <tr>
+                <th>《荀子·宥坐》原文选句</th>
+                <th>给人的提醒</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="td-key">「其洸洸乎不淈尽，似道」——奔流不息</td><td>活水不竭，道亦生生不息</td></tr>
+              <tr><td class="td-key">「盈不求概，似正」——水满自平</td><td>不靠外物校平，自有分寸</td></tr>
+              <tr><td class="td-key">「以出以入以就鲜洁，似善化」</td><td>吐故纳新，终归于纯净</td></tr>
+              <tr><td class="td-key">「其万折也必东，似志」——曲折归海</td><td>历尽曲折，方向不改</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout-warm">
+          <p style="color:var(--purple);font-weight:600">
+            朱熹《观书有感·其二》：昨夜江边春水生，艨艟巨舰一毛轻。向来枉费推移力，此日中流自在行。
+          </p>
+          <p>
+            「其一」讲源头活水，「其二」讲春水蓄力：巨舰搁浅时硬推费力，一夜春水涨满便轻如鸿毛。<b>硬推不如蓄水，苦熬不如开源。</b>
+          </p>
+        </div>
+      </div>
+
+      <!-- 第 19 页：释家观水 -->
+      <div id="ch3-shi" class="sub-section">
+        <div class="sub-kicker">释家观水 · 自性本清</div>
+        <h3 class="sub-title">一月普现一切水：禅门的水月与照见</h3>
+        <div class="sub-rule"></div>
+
+        <p>
+          儒家的「天泉证道」之外，还有一段鲜为人知却极贴切的缘分：<b>在禅宗里，有一部震烁千古的名著，篇名就叫《证道歌》</b>——唐代永嘉玄觉禅师所作。「证道」二字，本就写在禅门正脉里。《证道歌》中有四句，写尽一源万流的水月妙境：
+        </p>
+
+        <div class="poem-box">
+          <div class="poem-lines">
+            一性圆通一切性，一法遍含一切法。<br>
+            一月普现一切水，一切水月一月摄。
+          </div>
+          <div class="poem-author">唐 · 永嘉玄觉《证道歌》</div>
+        </div>
+
+        <p>
+          一轮明月高悬天际，却同时映照在千万条河流里；千江各有各的月影，而真正的月亮只有一轮。这与宋代禅林的名偈「千江有水千江月，万里无云万里天」是同一个境界：道不在别处，遍在一切水中，只待<b>水静心澄，自然映现</b>。
+        </p>
+
+        <h4 class="minor-h">低头便见水中天</h4>
+        <p style="color:var(--purple-mid)">「手把青秧插满田，低头便见水中天。心地清净方为道，退步原来是向前。」（禅门偈诗，传为布袋和尚作）</p>
+        <p>
+          弯腰插秧，一低头，忽然看见广阔的天竟映在脚下一汪清水里。<b>「天泉」二字最美的画面，不过如此</b>：天不在遥远的高处，天就在澄澈的泉水中。人要见天，先让心中的水静下来。
+        </p>
+
+        <div class="two-col">
+          <div class="col-box">
+            <h4>《六祖坛经》· 清不在外求</h4>
+            <p>「菩提自性，本来清净，但用此心，直了成佛。」</p>
+            <p>泉之清，是洗净本有的泥沙，而非向外乞求；与孟子性善、阳明良知遥相呼应。</p>
+          </div>
+          <div class="col-box">
+            <h4>《心经》· 水静始能照见</h4>
+            <p>「照见五蕴皆空，度一切苦厄。」</p>
+            <p>「般若」即智慧。智慧的第一义不是多知，而是「照见」——如方塘一鉴、止水一泓。</p>
+          </div>
+        </div>
+
+        <div class="sanjiao-bar">
+          <div class="sj-cell"><b>道家言其「德」</b><span>上善若水，利物不争</span></div>
+          <div class="sj-cell"><b>儒家言其「源」</b><span>不盈科不行，源头活水</span></div>
+          <div class="sj-cell"><b>释家言其「性」</b><span>自性本清，澄心照见</span></div>
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch4">文化内涵</a>
+          <span>道言其德，儒言其源，释言其性。既然水载得起三教的道，证道天泉这一瓶，装的究竟是什么道？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第四章：文化内涵（第 20–23 页） ==================== -->
+    <section id="ch4" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">肆 · 文化内涵 · 20–23</span>
+      </div>
+      <div class="kicker">第四章 · CULTURAL CONNOTATION</div>
+      <div class="ch-head">
+        <h2 class="ch-title">文化内涵</h2>
+        <span class="seal-stamp">心泉</span>
+      </div>
+      <div class="ch-sub">十六字心法：把「天」与「泉」，写进《大学》</div>
+      <div class="ch-divider"></div>
+
+      <p>
+        三教的观水智慧已经铺开，现在该让这瓶水自己开口了。证道天泉把自己的文化心髓，凝练成十六个字：
+      </p>
+
+      <div class="xinfa-plaque">
+        <div class="xinfa-plaque-in">
+          <div class="xinfa-label">品 牌 十 六 字 心 法</div>
+          <div class="xinfa-lines">
+            以证格物 &nbsp;·&nbsp; 以道致知<br>
+            以诚意为天 &nbsp;·&nbsp; 以正心为泉
+          </div>
+        </div>
+      </div>
+
+      <p>
+        这十六个字不是凭空想出的漂亮话，它接的是儒家最古老的修身谱系——<b>《礼记·大学》的「八条目」</b>。而且接得非常准：正好接住八条目的头四块基石。
+      </p>
+
+      <div class="batiaomu-wrap">
+        <div class="batiaomu-grid">
+          <div>
+            <div class="btm-group-row">
+              <div class="btm-box btm-inner">格物</div>
+              <div class="btm-box btm-inner">致知</div>
+              <div class="btm-box btm-inner">诚意</div>
+              <div class="btm-box btm-inner">正心</div>
+            </div>
+            <div class="btm-caption c-in">内圣四目 · 十六字心法所主</div>
+          </div>
+          <div>
+            <div class="btm-group-row">
+              <div class="btm-box btm-outer">修身</div>
+              <div class="btm-box btm-outer">齐家</div>
+              <div class="btm-box btm-outer">治国</div>
+              <div class="btm-box btm-outer">平天下</div>
+            </div>
+            <div class="btm-caption c-out">外王扩展 · 通向愿景的归宿</div>
+          </div>
+        </div>
+      </div>
+
+      <p style="text-align:center;color:var(--purple);font-weight:600;margin:18px 0">
+        《大学》：「物格而后知至，知至而后意诚，意诚而后心正，心正而后身修。」
+      </p>
+      <p>
+        前四目「格物、致知、诚意、正心」是向内的功夫，十六字心法前两句接「格物、致知」，后两句「以诚意为天、以正心为泉」接「诚意、正心」。至于后四目里的「齐家」与天下担当，并没有被丢掉——它在第六章的「一万个家庭、一千家企业」里等着我们。<b>先把内功练好，再把清泉送出去。</b>
+      </p>
+
+      <!-- 第 21 页：拆解「证」字 -->
+      <div id="ch4-zheng" class="sub-section">
+        <div class="sub-kicker">字源正解 · 言 ＋ 正 ＝ 证</div>
+        <h3 class="sub-title">先拆一个「证」字：开口即善，止于至善</h3>
+        <div class="sub-rule"></div>
+
+        <div class="zheng-split">
+          <div>
+            <div class="zheng-eq">
+              <div class="z-tile z-tile-dark">證</div>
+              <span class="z-op">＝</span>
+              <div class="z-tile z-tile-light">言</div>
+              <span class="z-op">＋</span>
+              <div class="z-tile z-tile-light">正</div>
+            </div>
+            <p class="note-small" style="margin-top:0;margin-bottom:16px">
+              《说文解字》：「證，諫也。从言，正聲。」——形声兼会意
+            </p>
+            <p>
+              <b>「言」——言乃心声，开口即善。</b>甲骨文「言」像舌头从口中伸出，上加一横示意「言从舌出」。《说文》「直言曰言，论难曰语」。口乃心之门户，心正而后言正；为善去恶，先从口中一句善言开始。
+            </p>
+            <p>
+              <b>「正」——足向目标，守一以止。</b>甲骨文「正」上为城邑／目标，下为「止」（脚），会意足向目的地行进。《说文》「正，是也。从止，一以止」，徐锴概括为「守一以止」——守住那个「一」，止于至善，至善就是那个「一」。
+            </p>
+            <p>
+              <b>从「谏正」到「证悟」。</b>段玉裁注《说文》「今俗以證為證驗字」。以语言谏正、把人扶回正道，本是「证」的古义；由此引申为证验、证明，再引申为证悟、证道——「言」＋「正」，<b>就是把歪斜的扶回正道，把虚浮的验成真实。</b>
+            </p>
+          </div>
+          <div>
+            <div class="poster-box">
+              <img src="assets/poster-gewu.jpg" alt="「以证格物」主题视觉海报" data-zoom="「以证格物」主题视觉海报：门启于言正之间，光出而格物">
+            </div>
+            <div class="photo-cap" style="text-align:center">▪ 「以证格物」主题视觉海报（点击查看大图）</div>
+          </div>
+        </div>
+
+        <div class="callout-warm">
+          <p>
+            <b>看懂这张海报，就懂了「格物」的光。</b>海报中央，左边的篆字「言」与右边的篆字「正」分立如门之两扉；两者之间，立着一道门框，门里透出一道笔直的金色光柱。光柱向下倾泻，聚成一座光的三角，落在「格物」二字上。海报上方写着一行小字：「门启于言正之间，光出而格物」。
+          </p>
+          <p>
+            言与正之间，开出一扇门；光从门里出来，落在事上，就叫「格物」。（小注：「證」字始见于篆文，甲骨文无独立「證」字，「言」「正」二字则有甲骨文。）至于这道「门」的形状，<a href="#ch5-emblem" style="color:var(--purple);font-weight:700">第五章看瓶贴</a>时，您还会与它重逢。
+          </p>
+        </div>
+      </div>
+
+      <!-- 第 22 页：以证格物、以道致知 -->
+      <div id="ch4-gewu" class="sub-section">
+        <div class="sub-kicker">十六字心法（上）· 格物与致知</div>
+        <h3 class="sub-title">前两句讲方法：心中有准绳，手上有实据</h3>
+        <div class="sub-rule"></div>
+
+        <div class="xinfa-item">
+          <div class="xi-num">其 一</div>
+          <div class="xi-title">以证格物</div>
+          <div class="xi-quote">王阳明《大学问》释「格」为「正」，讲「正其不正以归于正」。</div>
+          <p>
+            「格物」两个字，千百年来争得很热闹。朱熹讲「即物穷理」，阳明先生却在《大学问》里给了「格」一个很痛快很温厚的解释——<b>格者，正也，正其不正以归于正</b>。格物，就是把歪斜不正的东西扶正。
+          </p>
+          <p>
+            奇妙的是，「证」字右半边，恰好就是一个「正」字。<b>不正之物，以「正」格之</b>——汉字造字的结构里，早就藏着这层意思。这正是王阳明在赣南大地上讲的功夫：念头偏了，把它扶正；事做歪了，把它拉回正道。
+          </p>
+          <p>
+            而「证」还有第二层意思：验证、实证。格物不是关起门来凭空臆断，凡下一结论，皆须经过事实的印证。这一层，又接上了毛泽东在寻乌「没有调查，没有发言权」的求实精神。一个「证」字，一头连着阳明先生的正心，一头连着寻乌调查所体现的求实。
+          </p>
+          <div class="xi-daily"><span>日用之方</span>不道听途说，不拍脑袋下结论；遇事先问是非，再查实据——既不欺人，也不自欺。</div>
+        </div>
+
+        <div class="xinfa-item">
+          <div class="xi-num">其 二</div>
+          <div class="xi-title">以道致知</div>
+          <div class="xi-quote">《大学问》：「致知」不是向外充广知识之谓，而是「致吾心之良知焉耳」。</div>
+          <p>
+            我们总以为知道得越多越好，阳明先生却轻轻点了一句：<b>致知，不是向外多攒一堆知识，而是把本有的良知推致到每一件事上。</b>「致」字是推出去、做到家的意思——心里那一点知善知恶的光明，像灯火一样，照到哪里，就把哪里照亮。
+          </p>
+          <p>
+            十六字心法在这四字里特意嵌入了一个「道」字，作为致知之凭：<b>不靠机巧算计得逞，而靠大道通达</b>。读书求其明道，而不只背结论；经商求其合道，而不只算一时得失。就连拿起这瓶水喝一口，也可以有一刻的自觉：水有水的来处，人有人的去处，道不在高远之处，就在这一饮一啄之间。
+          </p>
+          <div class="xi-daily"><span>日用之方</span>读书不只记结论，更问是否合于良知；谋利不只算得失，更算是否合道、能否长久。</div>
+        </div>
+
+        <div class="center-quote">
+          「以证格物」把事做对，「以道致知」把心放正——<br>
+          一外一内，格物与致知就此贯通。
+        </div>
+      </div>
+
+      <!-- 第 23 页：以诚意为天、以正心为泉 -->
+      <div id="ch4-chengyi" class="sub-section">
+        <div class="sub-kicker">十六字心法（下）· 诚意与正心</div>
+        <h3 class="sub-title">后两句安名字：天者诚意之天，泉者正心之泉</h3>
+        <div class="sub-rule"></div>
+
+        <div class="xinfa-item">
+          <div class="xi-num">其 三</div>
+          <div class="xi-title">以诚意为天</div>
+          <div class="xi-quote">《中庸》：「诚者，天之道也。」《论语》：「天何言哉？四时行焉，百物生焉，天何言哉？」</div>
+          <p>
+            为什么「诚意」要配一个「天」字？因为天最诚：天不说话，却四季准时、百物生长，没有一分虚假，也不对谁偏私。而《大学》讲诚意，头三个字就是<b>「毋自欺」</b>——别骗自己，诚意才算真正开始。
+          </p>
+          <p>
+            一滴泉水从岩缝里涌出来，从不夸大自己，从不遮掩出处——这就是一瓶水的「诚」。对人少一点套路，对自己少一点自欺；承诺出口前想清楚，说出口就算数。
+          </p>
+        </div>
+
+        <div class="xinfa-item">
+          <div class="xi-num">其 四</div>
+          <div class="xi-title">以正心为泉</div>
+          <div class="xi-quote">《大学》：「欲修其身者，先正其心。」王阳明《咏良知》：「人人自有定盘针，万化根源总在心。」</div>
+          <p>
+            心，是人的「源头」。心如泉眼：泉眼正而清，流出千尺都是活水；泉眼浊而偏，下游再怎样装饰也是浑流。<b>正心是万流之母</b>——人心里的清泉涌动不息，外物便不能夺其澄明。事急先静心，心乱先正心；源头一念正了，后面的百句千事自然清。
+          </p>
+        </div>
+
+        <div class="banner-purple">
+          <div class="bp-tag">十 六 字 归 于 四 字 名</div>
+          <p>前两句「格物、致知」讲方法，后两句把品牌名里的「天」「泉」各安其位：</p>
+          <div class="bp-em">「证道天泉」四个字，说到底就是「诚意正心」。</div>
+        </div>
+
+        <h4 class="minor-h">品牌的文化底色</h4>
+        <div class="base-3">
+          <div class="base-cell">
+            <h5>源 正</h5>
+            <p>来路正，发心正<br>不取巧，不混淆</p>
+          </div>
+          <div class="base-cell">
+            <h5>性 清</h5>
+            <p>本色清，心地清<br>不自欺，不伪装</p>
+          </div>
+          <div class="base-cell">
+            <h5>利物而不争</h5>
+            <p>润万物，不张扬<br>利他人，亦成己</p>
+          </div>
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch5">品牌标识</a>
+          <span>心里的道有了，接着看它怎样长成一张让人一眼爱上的面孔——字、名、图、色。</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第五章：品牌标识（第 24–27 页） ==================== -->
+    <section id="ch5" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">伍 · 品牌标识 · 24–27</span>
+      </div>
+      <div class="kicker">第五章 · BRAND IDENTITY</div>
+      <div class="ch-head">
+        <h2 class="ch-title">品牌标识</h2>
+        <span class="seal-stamp">墨缘</span>
+      </div>
+      <div class="ch-sub">字、缘、图、色：一瓶水的文化表情</div>
+      <div class="ch-divider"></div>
+
+      <p>
+        拿起一瓶水，最先撞进眼睛的不是道理，而是字、形与颜色。瓶身上「证道天泉」四字行草，笔力遒劲而气韵洒脱——这四个字不是电脑字库，而是出自书法家<b>童心田</b>先生亲笔题写。
+      </p>
+
+      <div class="calligraphy-frame">
+        <div class="calligraphy-frame-in">
+          <img src="../brand-calligraphy-h.png" alt="「证道天泉」横式题字 · 童心田书">
+          <div class="cf-cap">「证道天泉」横式题字 · 童心田书（瓶身用竖排章法）</div>
+        </div>
+      </div>
+
+      <div id="ch5-tong">
+        <h4 class="minor-h">题字人：童心田先生</h4>
+        <p>
+          童心田，字思飞，河南沈丘人，生于 1955 年（乙未年）重阳节，研究生学历。军旅三十余年，曾任师政委、大校警衔；历任<b>新华社记者、《解放军报》编辑、《人民武警报》主编、《国家书画观察》总编</b>。系<b>中国书法家协会会员、中国作家协会会员</b>，出版书画评论等著作 12 部、300 余万字，主张「书有书道」「重韵尚法、阴阳和谐」。
+        </p>
+        <p>
+          他诸体兼善，<b>以行草见长</b>：直追二王，兼取米芾、王铎笔意，章法疏朗、大小错落，刚柔相济、内紧外放。其书法经国家版权保护中心批复为「童式书法」并获专利保护；作品曾印成邮票发行、镌刻于八达岭长城，亦曾作为国礼赠予外宾。
+        </p>
+
+        <div class="center-quote">
+          「书中有文，书中有道。」
+          <small>—— 作家二月河评「童式书法」</small>
+        </div>
+
+        <p>
+          <b>为什么是他来题「证道天泉」？</b>一则「书中有道」与「证道」天然相契：他写的不是四个漂亮的美术字，而是笔笔有来历、处处讲心性的功课。二则军旅与记者生涯给了四字「言正」的风骨——军人重信守，记者重真实；行草潇洒而不轻狂，正是<b>心正而后笔正</b>。
+        </p>
+      </div>
+
+      <!-- 第 25 页：了凡四训与童心田 -->
+      <div class="sub-section">
+        <div class="sub-kicker">题名之缘 · 《了凡四训》与「童心田」</div>
+        <h3 class="sub-title">名字里的福田：一切福田，不离方寸</h3>
+        <div class="sub-rule"></div>
+
+        <p>
+          一段极妙的缘分，藏在题字人自己的名字里。《了凡四训·立命之学》中，云谷禅师点醒袁了凡，留下一句千古名言：
+        </p>
+
+        <div class="center-quote">
+          一切福田，不离方寸。<br>
+          从心而觅，感无不通。
+          <small>—— 《了凡四训 · 立命之学》 · 云谷禅师语</small>
+        </div>
+
+        <p>
+          所谓「方寸」，就是人的心——掌心方寸之地，便是一个人全部的福田。把「童心田」三个字放进这段话里读，竟字字都有回响。
+        </p>
+
+        <div class="two-col">
+          <div class="col-box">
+            <h4>第一层 ·「童」者，赤子真心</h4>
+            <p>《孟子·离娄上》说：「大人者，不失其赤子之心者也。」明代李贽《童心说》更直陈：<b>「夫童心者，真心也」「绝假纯真、最初一念之本心也」</b>。童心不是幼稚，而是未被世故与私欲染污的真心。</p>
+            <p>高山自涌泉最可贵处，也正是「绝假纯真」。向外求，水在高山源头；向内求，真心在你的源头。</p>
+          </div>
+          <div class="col-box">
+            <h4>第二层 ·「心田」者，方寸福田</h4>
+            <p>既然「一切福田，不离方寸」，心就是一块田——「心田」。田里长出什么，全看种什么种子、引什么水浇。《六祖坛经》说：「心地含诸种，普雨悉皆萌。」</p>
+            <p>「童心田」是一方留着真心种子的福田，「天泉」正是浇灌这方心田的活水。<b>心田得泉灌，福田自然生。</b></p>
+          </div>
+        </div>
+
+        <div class="callout-warm">
+          <div class="cw-title">第三层 ·「感无不通」，落在一笔一画里</div>
+          <p>
+            你以何种心呼唤，便与何种道相应。一位名叫「童心田」的书法家，提笔为「证道天泉」写下注脚——笔从他的心里流出，字落在水瓶上，水又流进千万人的心田。
+          </p>
+          <p style="text-align:center;color:var(--purple);font-weight:700;font-size:17px;margin-top:10px">
+            字由心生，泉从心出；以童心守真心，以心田种福田。
+          </p>
+        </div>
+      </div>
+
+      <!-- 第 26 页：徽标、瓶贴与星图 -->
+      <div id="ch5-emblem" class="sub-section">
+        <div class="sub-kicker">图纹之喻 · 徽标、瓶贴与星空山脉</div>
+        <h3 class="sub-title">握在手里的小传：徽标、瓶贴与星图</h3>
+        <div class="sub-rule"></div>
+
+        <div class="id-visual-pair">
+          <div>
+            <div class="id-card" style="height:220px">
+              <img src="assets/seal-ink.png" alt="「证」字徽标（墨线示意）" data-zoom="「证」字徽标（墨线示意）：海棠花窗内嵌「言」「正」">
+            </div>
+            <div class="photo-cap" style="text-align:center">「证」字徽标（墨线示意）</div>
+          </div>
+          <div>
+            <div class="id-card star-card" style="height:220px">
+              <img src="assets/starmap-aquarius.jpg" alt="水瓶座星图环抱「证」字" data-zoom="水瓶座星图环抱「证」字 · 标注 Albali ε 与「虚宿一」">
+            </div>
+            <div class="photo-cap" style="text-align:center">水瓶座星图环抱「证」字 · 标注 Albali ε 与「虚宿一」（海报局部）</div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h4 class="minor-h" style="margin-top:0">徽标之妙：一扇海棠花窗里的「言」与「正」</h4>
+            <p>
+              细看这枚徽标，它并不是普通圆章：外廓作<b>四出海棠花窗之形</b>，四瓣弧线相衔、斜角微敛，像园林里一扇精致的花窗；窗内嵌的「证」字，被化解为横平竖直、如窗棂格扇般的几何线条——左见「言」之横画排布，右见「正」之横竖骨力。
+            </p>
+            <p>
+              <b>花窗是中国人「借景」的器具，窗棂则讲究横平竖直。</b>以花窗为外、以「言正」为内，正是把「证」字的字形与「心正言正」的寓意，直接铸成了一枚印章。
+            </p>
+            <div class="callout-warm" style="margin-top:16px">
+              <p>
+                <b>还记得上一章那道「光门」吗？</b>「门启于言正之间」——拱形紫标的外轮廓，正是一道圆润的门券：一道立在瓶身上的「言正之门」。上承星空、中立题字与证印、下接地脉山形，小小瓶贴，自成一方天地的秩序。
+              </p>
+            </div>
+          </div>
+
+          <div>
+            <h4 class="minor-h" style="margin-top:0">水瓶座：天上的「传水者」</h4>
+            <p>
+              星图右上角的小字把答案写在天幕上：<b>AQUARIUS · 水瓶座 · 传水者</b>。在西方星象里，水瓶座（The Water Bearer）本义就是「执瓶注水之人」——天穹之上，有一位星座使者正手执水瓶，向人间倾注清流。
+            </p>
+            <p>
+              细看星线，旁边既标了西名 <b>Albali ε</b>（宝瓶座 ε 星），又标了<b>「虚宿一」</b>的中国星宿名——西方的传水者与中国的星宿，同守一枚「证」字。群星如列队作证：<b>星汉为言，苍穹作证。</b>
+            </p>
+
+            <h4 class="minor-h">山脉图：山下出泉，蒙以养正</h4>
+            <p>
+              瓶身下方的山脉轮廓，落墨的是东江源寻乌群峰（如海拔 1529.8 米的项山甑）。把取水的山直接画在瓶底，正是「水源说得清」的视觉签名。
+            </p>
+            <p>
+              山形又暗合《周易·蒙卦》：<b>「山下出泉，蒙；君子以果行育德」</b>，彖传曰<b>「蒙以养正，圣功也」</b>。泉水从山下涌出，正像心智初启，最要紧的是以正道涵养它。
+            </p>
+          </div>
+        </div>
+
+        <div class="center-quote">
+          天上有一位传水者，人间有一瓶天泉；上星空为天，下山脉为地，中间一瓶活水贯通。
+          <small>「蒙以养正」，把「启蒙智慧」与「正心」系在一起——这正是紫色会通之后，「智慧之泉」四字的先声。</small>
+        </div>
+      </div>
+
+      <!-- 第 27 页：紫色四喻 -->
+      <div id="ch5-purple" class="sub-section">
+        <div class="sub-kicker">色彩之喻 · 紫金与透明</div>
+        <h3 class="sub-title">紫色：一抹藏着两位圣人的紫</h3>
+        <div class="sub-rule"></div>
+        <p>
+          在中国传统五色观里，紫色从来不只是红与蓝的调和——它自带一层与天、与道、与文脉相关的尊贵与祥瑞。证道天泉以紫为主色（紫标、品牌色带与星图视觉），其中至少有四层讲究。
+        </p>
+
+        <div class="swatch-strip">
+          <div class="swatch-box">
+            <div class="sw-color" style="background:#261245"></div>
+            <div class="sw-info"><b>玄紫</b><span>道之沉</span></div>
+          </div>
+          <div class="swatch-box">
+            <div class="sw-color" style="background:#432374"></div>
+            <div class="sw-info"><b>葡紫</b><span>天之深</span></div>
+          </div>
+          <div class="swatch-box">
+            <div class="sw-color" style="background:#6d42a6"></div>
+            <div class="sw-info"><b>青莲</b><span>春之华</span></div>
+          </div>
+          <div class="swatch-box">
+            <div class="sw-color" style="background:#9d74cf"></div>
+            <div class="sw-info"><b>紫烟</b><span>心之澄</span></div>
+          </div>
+        </div>
+
+        <ul class="purple-layers">
+          <li>
+            <div class="pl-num">壹</div>
+            <div class="pl-body">
+              <h4>紫气东来 · 紫是「道」的颜色</h4>
+              <p>相传老子西出函谷关前，关令尹喜望见东方有紫气升腾，知有圣人将至。紫，是「大道将至」的征兆之色。一瓶水以紫为衣，尚未开口，先有一句无声的吉语：<b>道从东方来，泉自源头出。</b></p>
+            </div>
+          </li>
+          <li>
+            <div class="pl-num">贰</div>
+            <div class="pl-body">
+              <h4>紫微星汉 · 紫是「天」的颜色</h4>
+              <p>古代星象学以「紫微垣」为天之中枢，天帝居所与紫宫相应。瓶身以深紫托起星图与「证」字，正是在用「天的颜色」作画——天泉之天、星汉之星、智慧之深，都藏在这一片深紫里。</p>
+            </div>
+          </li>
+          <li class="highlight">
+            <div class="pl-num">叁</div>
+            <div class="pl-body">
+              <h4>紫阳与「万紫千红」· 揭晓第一章的伏笔</h4>
+              <p>第一章我们埋下过一个「紫」字，现在揭晓：写「为有源头活水来」的朱熹，别号<b>「紫阳」</b>，诗里又写<b>「万紫千红总是春」</b>。于是紫色完成了一次极温柔的会通——<b>阳明在天泉桥立「证道」，朱子在方塘边号「紫阳」、写「活水」，两位夫子的学问，被这瓶水融进了同一种颜色。</b></p>
+            </div>
+          </li>
+          <li>
+            <div class="pl-num">肆</div>
+            <div class="pl-body">
+              <h4>智慧灵心 · 紫是「心」的颜色</h4>
+              <p>现代色彩心理中，紫色居于红色的热忱与蓝色的沉静之间——<b>把热烈沉淀为深邃</b>，是极具智慧感与内省感的色彩。不喧哗，不冷峻，恰是「智慧之泉」的神色。</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="two-col">
+          <div class="col-box">
+            <h4>辅色 · 金：字有金光，如日照清泉</h4>
+            <p>金取「良知如日光」之意；金主信、主坚，喻品牌之诺如金。</p>
+          </div>
+          <div class="col-box">
+            <h4>器质 · 透明：无色，是对水最大的自信</h4>
+            <p>瓶身通透不施矫饰——正心者无私曲，源清者敢透明。</p>
+          </div>
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch6">品牌愿景</a>
+          <span>从一座桥、一座山、一句诗，到笔底的金字与瓶上的紫——这一切，想陪人走到哪里？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第六章：品牌愿景（第 28–29 页） ==================== -->
+    <section id="ch6" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">陆 · 品牌愿景 · 28–29</span>
+      </div>
+      <div class="kicker">第六章 · BRAND VISION</div>
+      <div class="ch-head">
+        <h2 class="ch-title">品牌愿景</h2>
+        <span class="seal-stamp">结缘</span>
+      </div>
+      <div class="ch-sub">让千家万户结缘证道天泉，共赴智慧彼岸</div>
+      <div class="ch-divider"></div>
+
+      <div class="banner-purple" style="padding:36px 28px">
+        <div style="font-size:clamp(21px,3.2vw,28px);color:var(--cream);letter-spacing:.12em;line-height:1.85;font-weight:600">
+          让千家万户，<br>
+          都能结缘证道天泉，共赴智慧彼岸。
+        </div>
+        <div class="gold-rule" style="width:120px;margin:20px auto 16px"></div>
+        <div style="font-family:var(--sans);font-size:14px;letter-spacing:.22em;color:var(--gold-bright)">
+          千家万户 —— 一万个家庭 &nbsp;·&nbsp; 一千家企业
+        </div>
+      </div>
+
+      <p>
+        「千家万户」本是中国人最熟悉的一句祝福语，寻常到容易被说滑了嘴。品牌可贵之处，在于把它拆开、落到实处，落成一个具体而温暖的尺度：<b>一万个家庭，一千家企业</b>。「万」与「千」，都是中国人心里圆满丰盛的数目；一旦变成具体的「一万」与「一千」，心愿就有了可以一盏一盏数得清的灯火。
+      </p>
+
+      <div class="two-col">
+        <div class="col-box">
+          <h4 style="font-size:22px">一万个家庭</h4>
+          <div style="font-family:var(--sans);font-size:12.5px;color:var(--gold-deep);margin-bottom:12px;letter-spacing:.08em">万家灯火 · 对应《大学》「齐家」</div>
+          <p>一万个家庭，是一家有一壶好水：晚饭围坐同饮，说的都是和气话，行的都是正道事。</p>
+          <p><b>以诚意为天</b>，家人之间少一分猜疑；<b>以正心为泉</b>，日常烟火多一分清宁。家是最好的修行道场，水是最日常的一封传道家书。</p>
+          <p class="note-small">〔家的画面〕晚饭桌上斟满一杯水，孩子讲学校的事，大人说一天的累——心正了，话就和了。</p>
+        </div>
+        <div class="col-box">
+          <h4 style="font-size:22px">一千家企业</h4>
+          <div style="font-family:var(--sans);font-size:12.5px;color:var(--gold-deep);margin-bottom:12px;letter-spacing:.08em">千帆竞发 · 立业而后达天下</div>
+          <p>一千家企业，连着市井百业、千行千帆。企业最需要的是「以证格物」的求实与「以道致知」的正见——经营最怕自欺与欺人。</p>
+          <p><b>商道即人道，做得正，才能做得久。</b>茶台上一杯干净的水，是宾主相见的诚意，也是一家企业风气的底色。</p>
+          <p class="note-small">〔业的画面〕客户落座，先递上一瓶说得清来路的水——还没谈生意，信任已经先落座了。</p>
+        </div>
+      </div>
+
+      <div class="center-quote" style="font-weight:500">
+        还记得第四章《大学》八条目后四格里的「齐家」吗？<br>
+        品牌的愿景，正是把八条目的理想，写成一万个屋檐与一千家灯火。
+      </div>
+
+      <!-- 第 29 页 -->
+      <div id="ch6-tongzhou" class="sub-section">
+        <div class="sub-kicker">愿景下篇 · 共赴与彼岸</div>
+        <h3 class="sub-title">不是独渡，是同舟</h3>
+        <div class="sub-rule"></div>
+
+        <p>
+          细品愿景里的两个字——<b>「共赴」</b>。它没有用「独达」，也没有用「我渡」。这恰是「天泉证道」精神的回响：当年阳明先生在天泉桥上劝弟子「相资为用，不可各执一边」，道的圆满，从来不是一个人关起门来独自实现的。
+        </p>
+        <p>
+          品牌也不把智慧做成少数人的秘传，而是以<b>一瓶水</b>作结缘的媒介——水是最没有门槛的礼物。递过去一瓶，话匣子就开了；话匣子开了，书也就可以一起读了。
+        </p>
+
+        <h4 class="minor-h">公益读书分享会：瓶水相逢，因书相证</h4>
+        <p>
+          这正是品牌<b>公益读书分享会</b>存在的意义：一万个家庭与一千家企业的「结缘」，不是一次性的买卖，而是共饮一瓶水之后的共读——以《传习录》等中华经典为引，围泉而坐，把读过的道理放回日常去践行。
+        </p>
+
+        <div class="center-quote">
+          以经典为引 &nbsp;·&nbsp; 持续践行 &nbsp;·&nbsp; 共创幸福
+          <small>一瓶水负责相识，一本书负责相知，一次次共同的践行负责相证</small>
+        </div>
+
+        <h4 class="minor-h">「智慧彼岸」四字，本来就是佛经里的话</h4>
+        <p>《心经》全称《般若波罗蜜多心经》。把梵文名拆开看，意思再明白不过：</p>
+
+        <div class="prajna-eq">
+          <div class="pq-part"><b>般若</b><span>prajñā · 智慧</span></div>
+          <span class="pq-op">＋</span>
+          <div class="pq-part"><b>波罗蜜多</b><span>pāramitā · 到彼岸</span></div>
+          <span class="pq-op">＝</span>
+          <div class="pq-part"><b>以智慧到彼岸</b><span>品牌译作「共赴智慧彼岸」</span></div>
+        </div>
+
+        <p>
+          「般若」是智慧，「波罗蜜多」是到彼岸。所以「共赴智慧彼岸」并非生造，而是把《心经》最核心的意思，译成了一句人人能懂、人人愿同行的话。再连上前文的「以正心为泉」，祝福便完整了：<b>以正心为泉，以智慧为舟。</b>
+        </p>
+
+        <div class="center-quote" style="font-weight:500">
+          一瓶水，是最轻的结缘；一本书，是最深的相认。
+        </div>
+
+        <div class="next-ch-bar">
+          <span class="nc-tag">下一章</span>
+          <a href="#ch7">品牌定位</a>
+          <span>桥、山、诗、字、色、心愿都讲完了，现在该落最后一锤——如果只用一个词说清它是谁？</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 第七章：品牌定位（第 30–32 页） ==================== -->
+    <!-- 第 30 页：智慧之泉深紫全幅页 -->
+    <section id="ch7" class="plate-purple">
+      <div class="plate-frame">
+        <div class="plate-frame-inner">
+          <div style="display:flex;justify-content:space-between;font-family:var(--sans);font-size:12px;letter-spacing:.26em;color:var(--gold);opacity:.82;margin-bottom:44px;flex-wrap:wrap;gap:8px">
+            <span>柒 · 品牌定位</span>
+            <span>BRAND POSITIONING</span>
+          </div>
+          <div style="font-family:var(--sans);font-size:13px;letter-spacing:.45em;color:var(--gold);margin-bottom:18px;padding-left:.45em">
+            品牌定位语
+          </div>
+          <h2 style="font-size:clamp(40px,6.5vw,58px);color:var(--gold-bright);letter-spacing:.3em;padding-left:.3em;font-weight:700;margin-bottom:24px">
+            智慧之泉
+          </h2>
+          <div class="gold-rule" style="width:120px;margin:20px auto 26px"></div>
+          <div style="font-size:clamp(18px,2.8vw,23px);color:#fff;letter-spacing:.2em;margin-bottom:36px">
+            源头有活水，心中有良知
+          </div>
+          <p style="max-width:560px;margin:0 auto 44px;text-align:center;font-size:15.5px;color:var(--cream);opacity:.88;line-height:2.2">
+            解渴与康健，是一瓶水的本分，却不是它的名字与出处。<br>
+            本分必须做好——源头清清楚楚，水质清冽甘甜；<br>
+            但在本分之上，一瓶出生在天泉桥思想史里、<br>
+            出生在寻乌两段求真实践里的水，<br>
+            它的志向理应越过「养身」，直抵「养心」与「启智」。
+          </p>
+          <div style="font-family:var(--sans);font-size:13px;letter-spacing:.42em;color:var(--gold);opacity:.84">
+            有 源 &nbsp;·&nbsp; 能 照 &nbsp;·&nbsp; 不 息 &nbsp;·&nbsp; 利 物
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 第 31–32 页：四重含义、金字塔与话语体系 -->
+    <section id="ch7-pyramid" class="book-sheet">
+      <div class="running-head">
+        <span>证道天泉 · 品牌文化志</span>
+        <span class="rh-right">柒 · 品牌定位 · 31–32</span>
+      </div>
+
+      <div class="sub-kicker">定位拆解 · 四字定位的支撑</div>
+      <h3 class="sub-title">「智慧之泉」的四重含义与三层根基</h3>
+      <div class="sub-rule"></div>
+
+      <div class="two-col">
+        <div class="col-box">
+          <h4>一 · 有源 —— 追本溯源的智慧</h4>
+          <p>泉区别于雨、区别于雾，在于它有源头。智慧的第一课，是不随波逐流、凡事追根问底：看水知源，看人知心，看事知本。</p>
+        </div>
+        <div class="col-box">
+          <h4>二 · 能照 —— 澄心自知的智慧</h4>
+          <p>泉清如镜，一如《庄子》「鉴于止水」与《心经》「照见」。<b>智慧始于自知</b>：一杯清水在手，提醒自己先让心澄下来。</p>
+        </div>
+        <div class="col-box">
+          <h4>三 · 不息 —— 日新又新的智慧</h4>
+          <p>自涌泉可贵在一个「活」字。智慧也不是背下来就不再变的结论，而是源源不断的更新——「问渠那得清如许」，全在有活水常来。</p>
+        </div>
+        <div class="col-box">
+          <h4>四 · 利物 —— 成人成己的智慧</h4>
+          <p>「水善利万物而不争」。真正的智慧最后一定指向利他：立业利人、居家和亲——<b>智慧之泉，终要流向别人。</b></p>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-top:26px">
+        <h4 class="minor-h" style="margin:0">品牌定位金字塔</h4>
+        <span style="font-family:var(--sans);font-size:12px;letter-spacing:.2em;color:var(--ink-dim)">由水入道 · 由道入心</span>
+      </div>
+
+      <div class="pyramid-grid">
+        <div class="pyramid-svg-wrap">
+          <svg viewBox="0 0 320 264" role="img" aria-label="品牌定位金字塔：塔顶智慧之泉、塔身文化之水、塔基源头活水">
+            <!-- 塔顶 -->
+            <polygon points="160,12 108,96 212,96" fill="#2f1754" stroke="#9a7832" stroke-width="1"/>
+            <text x="160" y="64" text-anchor="middle" fill="#dfc27d" font-size="17" font-family="Georgia, Songti SC, STSong, serif" font-weight="700">智慧</text>
+            <text x="160" y="85" text-anchor="middle" fill="#dfc27d" font-size="17" font-family="Georgia, Songti SC, STSong, serif" font-weight="700">之泉</text>
+            <!-- 塔身 -->
+            <polygon points="104,102 216,102 264,178 56,178" fill="#e5d9f4" stroke="#4d2a80" stroke-width="1"/>
+            <text x="160" y="146" text-anchor="middle" fill="#2f1754" font-size="17" font-family="Georgia, Songti SC, STSong, serif" font-weight="700">文化之水</text>
+            <!-- 塔基 -->
+            <polygon points="52,184 268,184 312,254 8,254" fill="#efe4c9" stroke="#9a7832" stroke-width="1"/>
+            <text x="160" y="226" text-anchor="middle" fill="#272130" font-size="17" font-family="Georgia, Songti SC, STSong, serif" font-weight="700">源头活水</text>
+          </svg>
+        </div>
+
+        <div class="pyramid-tiers">
+          <div class="pt-item">
+            <h4>塔顶 · 魂<span>｜精神定位</span></h4>
+            <p>「智慧之泉」＋十六字心法＋「共赴智慧彼岸」，以启智正心为最高追求。</p>
+          </div>
+          <div class="pt-item">
+            <h4>塔身 · 道<span>｜文化定位</span></h4>
+            <p>天泉证道、源头活水；叶芳归正的正心与寻乌调查的求实；儒释道三教水喻为经。</p>
+          </div>
+          <div class="pt-item">
+            <h4>塔基 · 水<span>｜产品根基</span></h4>
+            <p>寻乌东江源 1500 余米高山自涌泉，白沙星社出品；水源说得清、水质看得见、承诺做得到。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="callout-warm">
+        <p>
+          <b>金字塔的顺序不能颠倒</b>：没有塔基的「好水」，塔身的文化就是空中楼阁；只有塔基而没有塔身与塔顶，水再好，也只是货架上千百瓶水里默默无闻的一瓶。
+        </p>
+      </div>
+
+      <!-- 第 32 页：话语体系与使用场景 -->
+      <div id="ch7-system" class="sub-section">
+        <div class="sub-kicker">品牌话语体系 · 统一口径与读用指南</div>
+        <h3 class="sub-title">一张表收进全册，三种场景随时取用</h3>
+        <div class="sub-rule"></div>
+
+        <div class="table-wrap">
+          <table class="book-table">
+            <thead>
+              <tr>
+                <th>项目</th>
+                <th>定稿表述</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="td-key">品牌名称</td><td>证道天泉®（英文：DAO VERIFIED AT TIANQUAN）</td></tr>
+              <tr><td class="td-key">品牌定位</td><td><b>智慧之泉</b></td></tr>
+              <tr><td class="td-key">核心主张</td><td>源头有活水，心中有良知。</td></tr>
+              <tr><td class="td-key">文化联句</td><td>为善去恶是格物 · 为有源头活水来</td></tr>
+              <tr><td class="td-key">十六字心法</td><td>以证格物 · 以道致知 · 以诚意为天 · 以正心为泉</td></tr>
+              <tr><td class="td-key">文化底色</td><td>源正 · 性清 · 利物而不争</td></tr>
+              <tr><td class="td-key">品质承诺</td><td>水源说得清 · 水质看得见 · 承诺做得到</td></tr>
+              <tr><td class="td-key">品牌愿景</td><td>让千家万户（一万个家庭和一千家企业）都能结缘证道天泉，共赴智慧彼岸</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h4 class="minor-h">三种使用场景（给把这本书递给别人的你）</h4>
+        <div class="scene-list">
+          <div class="scene-item">
+            <h4>一、三分钟讲清楚 · 宴请或初次见面</h4>
+            <p>只讲三点：名字出自王阳明「天泉证道」与朱熹「源头活水」；水来自东江源头寻乌海拔 1500 余米高山自涌泉；定位「智慧之泉」，主张「源头有活水，心中有良知」。再把藏珍页发过去。</p>
+          </div>
+          <div class="scene-item">
+            <h4>二、十分钟茶叙 · 朋友深聊或客户品鉴</h4>
+            <p>照着瓶身讲标识：童心田题字与「书中有道」评语、名字暗合《了凡四训》、花窗里的「言正」徽标、水瓶座传水者与「蒙以养正」的山脉，最后落在紫阳朱子与阳明的紫色会通。</p>
+          </div>
+          <div class="scene-item">
+            <h4>三、公益读书分享会 · 共读开场</h4>
+            <p>从「以水载道」选一段经典（老子七德、孟子不盈科、玄觉《证道歌》皆可），再读十六字心法，请大家说说自己的「源头活水」是什么——一瓶水负责相识，一本书负责相知。</p>
+          </div>
+        </div>
+
+        <p style="text-align:center;color:var(--ink-dim);font-size:14px;margin-top:26px">
+          下方为品牌藏珍页：整页纯画面，无任何书眉页脚，<br>
+          保存原图或整页截屏，就是一张完整的品牌海报。
+        </p>
+      </div>
+    </section>
+
+    <!-- ==================== 附 · 第 33 页：藏珍页 ==================== -->
+    <section id="treasure" class="treasure-sec">
+      <div class="treasure-head">
+        <div class="kicker">附 · 第 33 页 · 藏珍页</div>
+        <h2>一页读懂证道天泉</h2>
+        <p>整页纯画面，专为收藏、转赠友人与品牌分享设计</p>
+        <div class="treasure-actions">
+          <a class="cover-btn cover-btn-primary" href="assets/poster-treasure.png" download="证道天泉-藏珍页海报.png">保存藏珍海报 (PNG)</a>
+          <a class="cover-btn cover-btn-ghost" href="tianquan-brand-culture.pdf" download="证道天泉-品牌文化志.pdf">下载完整珍藏版 PDF</a>
+          <a class="cover-btn cover-btn-ghost" href="../index.html">返回官网首页</a>
+        </div>
+      </div>
+
+      <div class="treasure-poster-wrap">
+        <img src="assets/poster-treasure.png" alt="证道天泉 · 品牌藏珍页海报" data-zoom="证道天泉 · 品牌藏珍页（第 33 页纯画面海报）">
+      </div>
+      <div class="treasure-tip">提示：点击海报可全屏预览；手机端长按海报即可直接保存至相册</div>
+    </section>
+
+    <!-- ========== 尾页 ========== -->
+    <footer class="book-footer">
+      <div class="book-footer-links">
+        <a href="../index.html">返回证道天泉官网</a>
+        <a href="../index.html#product">了解产品</a>
+        <a href="../index.html#chat">咨询客服小证</a>
+        <a href="#cover">回到卷首</a>
+        <a href="tianquan-brand-culture.pdf" download="证道天泉-品牌文化志.pdf">下载珍藏版 PDF</a>
+      </div>
+      <p>证道天泉® · 品牌文化志（珍藏版）　|　出品：白沙星社　|　制造：项山泉</p>
+      <p>源头有活水，心中有良知 · 以经典为引 · 持续践行 · 共创幸福</p>
+    </footer>
+  </main>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<!-- 看图灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="大图预览">
+  <button class="lightbox-close" id="lightboxClose" type="button" aria-label="关闭">×</button>
+  <img id="lightboxImg" src="" alt="">
+  <div class="lightbox-cap" id="lightboxCap"></div>
+</div>
+
+<script>
+(function(){
+  const progressBar = document.getElementById('readProgress');
+  const toTop = document.getElementById('toTop');
+  const sidebar = document.getElementById('sidebar');
+  const tocToggle = document.getElementById('tocToggle');
+  const drawerMask = document.getElementById('drawerMask');
+
+  function updateScroll(){
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - window.innerHeight;
+    const pct = max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0;
+    progressBar.style.width = pct.toFixed(2) + '%';
+    toTop.classList.toggle('show', window.scrollY > 560);
+  }
+  window.addEventListener('scroll', updateScroll, {passive:true});
+  updateScroll();
+
+  toTop.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+  /* 移动端目录抽屉 */
+  function setDrawer(open){
+    sidebar.classList.toggle('open', open);
+    drawerMask.classList.toggle('open', open);
+    tocToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  tocToggle.addEventListener('click', () => setDrawer(!sidebar.classList.contains('open')));
+  drawerMask.addEventListener('click', () => setDrawer(false));
+  sidebar.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', () => setDrawer(false));
+  });
+
+  /* 当前阅读章节高亮 */
+  const tocAnchors = Array.from(sidebar.querySelectorAll('a[href^="#"]'));
+  const targets = tocAnchors
+    .map(a => ({a, el: document.querySelector(a.getAttribute('href'))}))
+    .filter(x => x.el);
+
+  if ('IntersectionObserver' in window && targets.length){
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          const id = '#' + entry.target.id;
+          tocAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === id));
+        }
+      });
+    }, {rootMargin:'-16% 0px -70% 0px', threshold:0});
+    targets.forEach(t => io.observe(t.el));
+  }
+
+  /* 点击插画/海报查看大图 */
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbCap = document.getElementById('lightboxCap');
+  const lbClose = document.getElementById('lightboxClose');
+
+  document.querySelectorAll('img[data-zoom]').forEach(img => {
+    img.addEventListener('click', () => {
+      lbImg.src = img.src;
+      lbImg.alt = img.alt;
+      lbCap.textContent = img.getAttribute('data-zoom') || img.alt || '';
+      lb.classList.add('open');
+    });
+  });
+  function closeLb(){ lb.classList.remove('open'); }
+  lbClose.addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+})();
+</script>
+</body>
+</html>
